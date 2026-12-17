@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,Region,Sales_Channel,Category,Product,Quantity,Unit_Price_INR,Discount_Rate,Revenue_INR
+ORD00001,2025-03-15,East,Store,Fashion,Backpack,2,963.48,0.1,1734.26
+ORD00002,2025-02-16,East,Store,Fashion,T-Shirt,3,494.05,0.05,1408.04
+ORD00003,2025-11-21,East,Store,Beauty,Shampoo,2,235.42,0.1,423.76
+ORD00004,2025-05-10,South,Online,Fashion,T-Shirt,3,545.98,0.15,1392.25
+ORD00005,2025-12-03,East,Online,Home,Desk Lamp,1,743.76,0.1,669.38
+ORD00006,2025-06-21,North,Online,Home,Storage Box,1,327.33,0.0,327.33
+ORD00007,2025-02-05,East,Store,Fashion,Sneakers,2,1918.7,0.1,3453.66
+ORD00008,2025-04-16,West,Online,Home,Desk Lamp,4,828.16,0.0,3312.64
+ORD00009,2025-07-22,South,Online,Fashion,Sneakers,3,1872.82,0.1,5056.61
+ORD00010,2025-09-01,South,Store,Electronics,Keyboard,2,1291.49,0.1,2324.68
+ORD00011,2025-05-07,West,Online,Fashion,T-Shirt,3,479.43,0.0,1438.29
+ORD00012,2025-03-27,West,Store,Beauty,Moisturizer,1,318.17,0.0,318.17
+ORD00013,2025-06-02,West,Online,Fashion,Backpack,4,928.54,0.05,3528.45
+ORD00014,2025-09-21,North,Online,Electronics,Power Bank,4,792.91,0.0,3171.64
+ORD00015,2025-09-07,North,Online,Fashion,Jeans,2,1170.47,0.0,2340.94
+ORD00016,2025-12-18,West,Store,Electronics,Mouse,2,539.78,0.1,971.6
+ORD00017,2025-01-29,East,Online,Fashion,Jeans,3,1186.86,0.0,3560.58
+ORD00018,2025-04-22,East,Store,Electronics,Headphones,3,913.24,0.0,2739.72
+ORD00019,2025-02-04,West,Online,Fashion,Backpack,2,921.89,0.1,1659.4
+ORD00020,2025-06-30,West,Store,Electronics,Mouse,1,482.02,0.0,482.02
+ORD00021,2025-08-12,West,Store,Electronics,Keyboard,4,1320.06,0.0,5280.24
+ORD00022,2025-10-13,North,Store,Home,Storage Box,2,319.87,0.05,607.75
+ORD00023,2025-07-18,North,Online,Fashion,Backpack,2,857.1,0.0,1714.2
+ORD00024,2025-11-24,West,Store,Beauty,Shampoo,1,231.08,0.1,207.97
+ORD00025,2025-04-28,East,Online,Electronics,Headphones,3,939.81,0.1,2537.49
+ORD00026,2025-07-22,South,Online,Electronics,Headphones,1,875.79,0.15,744.42
+ORD00027,2025-12-28,West,Online,Beauty,Shampoo,2,249.75,0.0,499.5
+ORD00028,2025-12-29,East,Store,Home,Bedsheet,4,1077.26,0.1,3878.14
+ORD00029,2025-05-30,West,Store,Home,Desk Lamp,2,842.47,0.1,1516.45
+ORD00030,2025-12-08,East,Online,Electronics,Keyboard,1,1231.7,0.0,1231.7
+ORD00031,2025-04-13,South,Store,Electronics,Keyboard,3,1396.31,0.0,4188.93
+ORD00032,2025-02-22,West,Store,Home,Desk Lamp,2,721.33,0.0,1442.66
+ORD00033,2025-06-02,South,Store,Electronics,Keyboard,3,1349.47,0.1,3643.57
+ORD00034,2025-02-17,North,Online,Fashion,T-Shirt,4,461.45,0.15,1568.93
+ORD00035,2025-12-17,West,Online,Home,Storage Box,3,380.8,0.0,1142.4
+ORD00036,2025-02-08,East,Store,Fashion,Sneakers,4,1669.59,0.05,6344.44
+ORD00037,2025-11-06,West,Store,Beauty,Shampoo,4,247.38,0.1,890.57
+ORD00038,2025-03-26,East,Store,Fashion,T-Shirt,2,502.07,0.1,903.73
+ORD00039,2025-12-18,North,Online,Home,Water Bottle,2,294.57,0.1,530.23
+ORD00040,2025-09-30,West,Store,Electronics,Power Bank,4,849.59,0.0,3398.36
+ORD00041,2025-12-01,West,Online,Electronics,Headphones,4,864.9,0.0,3459.6
+ORD00042,2025-02-12,West,Online,Electronics,Power Bank,2,722.48,0.0,1444.96
+ORD00043,2025-12-26,East,Store,Fashion,Backpack,3,879.87,0.0,2639.61
+ORD00044,2025-03-08,South,Online,Electronics,Mouse,2,472.73,0.0,945.46
+ORD00045,2025-02-04,West,Store,Electronics,Headphones,2,903.27,0.0,1806.54
+ORD00046,2025-11-04,South,Store,Electronics,Power Bank,4,863.34,0.2,2762.69
+ORD00047,2025-04-28,East,Online,Fashion,Backpack,4,833.29,0.05,3166.5
+ORD00048,2025-08-22,North,Online,Home,Storage Box,3,332.7,0.0,998.1
+ORD00049,2025-06-08,South,Online,Electronics,Keyboard,2,1264.29,0.0,2528.58
+ORD00050,2025-12-01,North,Store,Beauty,Moisturizer,3,347.67,0.0,1043.01
+ORD00051,2025-01-27,South,Online,Fashion,T-Shirt,4,502.27,0.1,1808.17
+ORD00052,2025-11-11,West,Store,Fashion,Jeans,3,1110.78,0.1,2999.11
+ORD00053,2025-03-03,South,Store,Electronics,Mouse,4,462.81,0.2,1480.99
+ORD00054,2025-12-12,West,Store,Fashion,Sneakers,4,1710.27,0.1,6156.97
+ORD00055,2025-09-05,South,Store,Electronics,Headphones,3,912.02,0.05,2599.26
+ORD00056,2025-08-07,West,Online,Home,Storage Box,1,379.1,0.0,379.1
+ORD00057,2025-09-24,East,Store,Fashion,Backpack,2,948.32,0.1,1706.98
+ORD00058,2025-05-13,West,Store,Electronics,Keyboard,4,1250.79,0.0,5003.16
+ORD00059,2025-12-13,South,Online,Home,Storage Box,2,365.03,0.1,657.05
+ORD00060,2025-12-27,West,Store,Home,Bedsheet,3,1042.51,0.2,2502.02
+ORD00061,2025-07-18,North,Store,Fashion,T-Shirt,1,507.81,0.1,457.03
+ORD00062,2025-06-17,East,Store,Electronics,Headphones,4,888.63,0.0,3554.52
+ORD00063,2025-10-11,West,Store,Electronics,Keyboard,4,1397.52,0.0,5590.08
+ORD00064,2025-08-26,West,Online,Fashion,Sneakers,1,1651.64,0.15,1403.89
+ORD00065,2025-04-16,West,Online,Electronics,Power Bank,4,750.77,0.15,2552.62
+ORD00066,2025-08-10,East,Online,Electronics,Mouse,4,529.09,0.0,2116.36
+ORD00067,2025-10-27,West,Online,Beauty,Sunscreen,4,420.71,0.1,1514.56
+ORD00068,2025-07-04,East,Online,Electronics,Power Bank,3,838.18,0.1,2263.09
+ORD00069,2025-07-10,South,Online,Fashion,T-Shirt,1,476.12,0.1,428.51
+ORD00070,2025-01-16,West,Online,Fashion,Sneakers,1,1937.22,0.1,1743.5
+ORD00071,2025-04-03,South,Online,Electronics,Keyboard,4,1288.23,0.1,4637.63
+ORD00072,2025-04-20,South,Store,Beauty,Shampoo,3,252.89,0.1,682.8
+ORD00073,2025-02-17,West,Online,Electronics,Keyboard,3,1274.07,0.05,3631.1
+ORD00074,2025-06-06,North,Online,Home,Water Bottle,3,305.64,0.1,825.23
+ORD00075,2025-04-20,North,Online,Electronics,Power Bank,3,769.76,0.0,2309.28
+ORD00076,2025-07-26,South,Online,Fashion,Jeans,2,1247.44,0.1,2245.39
+ORD00077,2025-07-12,North,Store,Fashion,Jeans,3,1182.55,0.1,3192.88
+ORD00078,2025-12-03,South,Online,Beauty,Moisturizer,1,349.25,0.05,331.79
+ORD00079,2025-11-14,West,Online,Beauty,Moisturizer,2,322.19,0.0,644.38
+ORD00080,2025-03-05,West,Store,Home,Bedsheet,2,961.82,0.1,1731.28
+ORD00081,2025-09-01,North,Store,Beauty,Moisturizer,2,324.82,0.1,584.68
+ORD00082,2025-10-09,South,Online,Beauty,Face Wash,2,191.48,0.1,344.66
+ORD00083,2025-06-20,West,Store,Fashion,Jeans,1,1129.23,0.05,1072.77
+ORD00084,2025-07-22,West,Online,Beauty,Face Wash,4,212.49,0.2,679.97
+ORD00085,2025-06-25,West,Online,Home,Desk Lamp,1,839.8,0.05,797.81
+ORD00086,2025-01-17,North,Store,Beauty,Moisturizer,4,330.35,0.0,1321.4
+ORD00087,2025-11-08,South,Store,Home,Water Bottle,1,283.67,0.15,241.12
+ORD00088,2025-01-22,West,Store,Fashion,Backpack,3,875.02,0.05,2493.81
+ORD00089,2025-06-07,South,Store,Home,Storage Box,4,373.57,0.05,1419.57
+ORD00090,2025-07-02,North,Store,Home,Bedsheet,3,1005.28,0.0,3015.84
+ORD00091,2025-04-05,East,Online,Fashion,Jeans,1,1160.36,0.0,1160.36
+ORD00092,2025-08-07,South,Store,Home,Water Bottle,1,269.54,0.0,269.54
+ORD00093,2025-08-26,South,Store,Beauty,Sunscreen,3,397.2,0.1,1072.44
+ORD00094,2025-11-13,North,Online,Fashion,Sneakers,2,1660.15,0.1,2988.27
+ORD00095,2025-10-27,South,Online,Fashion,Jeans,4,1315.2,0.0,5260.8
+ORD00096,2025-01-15,East,Online,Electronics,Mouse,2,526.68,0.05,1000.69
+ORD00097,2025-03-23,South,Store,Beauty,Face Wash,2,210.69,0.0,421.38
+ORD00098,2025-01-14,West,Store,Beauty,Shampoo,1,242.66,0.0,242.66
+ORD00099,2025-05-24,West,Online,Fashion,Backpack,4,964.71,0.1,3472.96
+ORD00100,2025-11-10,South,Online,Fashion,Sneakers,1,1620.72,0.05,1539.68
+ORD00101,2025-06-01,North,Store,Home,Storage Box,4,360.98,0.0,1443.92
+ORD00102,2025-08-04,East,Online,Electronics,Power Bank,3,782.53,0.0,2347.59
+ORD00103,2025-07-14,West,Online,Electronics,Mouse,2,520.72,0.15,885.22
+ORD00104,2025-07-29,South,Online,Electronics,Power Bank,1,878.51,0.1,790.66
+ORD00105,2025-01-31,West,Online,Beauty,Face Wash,2,184.45,0.05,350.46
+ORD00106,2025-08-20,East,Store,Home,Water Bottle,4,289.63,0.05,1100.59
+ORD00107,2025-07-24,East,Online,Home,Bedsheet,2,1078.32,0.0,2156.64
+ORD00108,2025-08-04,West,Online,Fashion,Jeans,1,1235.79,0.0,1235.79
+ORD00109,2025-04-02,South,Online,Electronics,Keyboard,4,1242.69,0.1,4473.68
+ORD00110,2025-12-30,East,Store,Home,Bedsheet,4,1033.88,0.15,3515.19
+ORD00111,2025-04-27,North,Online,Electronics,Headphones,3,827.42,0.1,2234.03
+ORD00112,2025-12-17,West,Online,Electronics,Power Bank,4,735.56,0.0,2942.24
+ORD00113,2025-11-07,North,Online,Home,Desk Lamp,3,769.05,0.0,2307.15
+ORD00114,2025-03-17,North,Online,Fashion,T-Shirt,2,479.25,0.05,910.58
+ORD00115,2025-04-11,West,Online,Electronics,Keyboard,4,1169.42,0.05,4443.8
+ORD00116,2025-11-04,West,Online,Fashion,Jeans,2,1141.53,0.0,2283.06
+ORD00117,2025-06-26,North,Store,Fashion,Jeans,1,1158.41,0.15,984.65
+ORD00118,2025-01-18,West,Online,Electronics,Headphones,3,833.95,0.15,2126.57
+ORD00119,2025-02-02,South,Store,Electronics,Headphones,1,920.6,0.0,920.6
+ORD00120,2025-11-08,South,Store,Electronics,Mouse,2,510.89,0.0,1021.78
+ORD00121,2025-11-28,North,Store,Electronics,Headphones,4,890.81,0.1,3206.92
+ORD00122,2025-10-19,North,Online,Home,Bedsheet,3,1019.13,0.0,3057.39
+ORD00123,2025-09-14,South,Store,Electronics,Power Bank,1,774.47,0.0,774.47
+ORD00124,2025-04-26,West,Online,Fashion,T-Shirt,4,537.92,0.1,1936.51
+ORD00125,2025-04-07,West,Store,Fashion,T-Shirt,1,499.73,0.2,399.78
+ORD00126,2025-02-16,North,Store,Fashion,T-Shirt,2,538.65,0.15,915.7
+ORD00127,2025-05-06,East,Online,Electronics,Mouse,1,508.44,0.0,508.44
+ORD00128,2025-03-26,South,Online,Fashion,Backpack,1,966.23,0.0,966.23
+ORD00129,2025-04-08,East,Online,Home,Bedsheet,3,1044.11,0.1,2819.1
+ORD00130,2025-01-05,North,Online,Home,Bedsheet,4,1058.15,0.05,4020.97
+ORD00131,2025-05-12,West,Online,Beauty,Shampoo,2,258.09,0.0,516.18
+ORD00132,2025-11-30,South,Store,Beauty,Sunscreen,4,376.03,0.05,1428.91
+ORD00133,2025-07-14,South,Online,Home,Desk Lamp,3,837.63,0.1,2261.6
+ORD00134,2025-11-12,West,Store,Beauty,Sunscreen,3,422.79,0.0,1268.37
+ORD00135,2025-12-06,North,Online,Electronics,Headphones,4,876.91,0.1,3156.88
+ORD00136,2025-08-01,East,Online,Fashion,Sneakers,3,1766.31,0.1,4769.04
+ORD00137,2025-05-02,South,Online,Electronics,Keyboard,2,1271.49,0.0,2542.98
+ORD00138,2025-03-30,East,Online,Beauty,Face Wash,3,183.04,0.1,494.21
+ORD00139,2025-06-15,West,Online,Electronics,Power Bank,1,802.52,0.05,762.39
+ORD00140,2025-08-27,West,Online,Beauty,Moisturizer,1,348.69,0.0,348.69
+ORD00141,2025-08-13,East,Online,Fashion,Jeans,4,1295.31,0.2,4144.99
+ORD00142,2025-04-22,East,Store,Electronics,Power Bank,4,807.45,0.0,3229.8
+ORD00143,2025-02-08,South,Store,Home,Storage Box,1,331.78,0.0,331.78
+ORD00144,2025-05-16,South,Online,Electronics,Power Bank,4,783.8,0.1,2821.68
+ORD00145,2025-05-21,East,Online,Beauty,Moisturizer,1,376.65,0.0,376.65
+ORD00146,2025-06-14,East,Store,Home,Desk Lamp,1,758.29,0.1,682.46
+ORD00147,2025-04-19,East,Store,Home,Storage Box,3,331.44,0.0,994.32
+ORD00148,2025-07-08,North,Online,Fashion,T-Shirt,2,498.06,0.05,946.31
+ORD00149,2025-11-01,West,Online,Electronics,Keyboard,1,1416.49,0.05,1345.67
+ORD00150,2025-04-03,East,Online,Electronics,Power Bank,1,723.9,0.0,723.9
+ORD00151,2025-08-30,East,Store,Fashion,T-Shirt,2,489.07,0.05,929.23
+ORD00152,2025-06-21,North,Online,Fashion,T-Shirt,2,464.36,0.15,789.41
+ORD00153,2025-08-21,West,Store,Home,Water Bottle,4,306.34,0.1,1102.82
+ORD00154,2025-08-22,West,Online,Home,Bedsheet,2,899.56,0.2,1439.3
+ORD00155,2025-07-01,East,Online,Home,Bedsheet,1,929.53,0.1,836.58
+ORD00156,2025-06-18,North,Store,Fashion,Jeans,3,1237.36,0.1,3340.87
+ORD00157,2025-08-02,North,Store,Home,Storage Box,1,361.43,0.15,307.22
+ORD00158,2025-12-29,West,Store,Fashion,T-Shirt,2,502.14,0.1,903.85
+ORD00159,2025-02-24,North,Store,Home,Storage Box,3,342.24,0.1,924.05
+ORD00160,2025-08-25,North,Online,Home,Storage Box,1,338.0,0.05,321.1
+ORD00161,2025-04-22,West,Online,Electronics,Keyboard,3,1339.4,0.1,3616.38
+ORD00162,2025-11-11,West,Online,Fashion,T-Shirt,4,473.72,0.1,1705.39
+ORD00163,2025-09-28,North,Store,Electronics,Keyboard,2,1344.4,0.15,2285.48
+ORD00164,2025-08-11,West,Store,Beauty,Face Wash,3,189.25,0.1,510.98
+ORD00165,2025-09-13,South,Online,Home,Desk Lamp,3,722.81,0.05,2060.01
+ORD00166,2025-11-08,North,Store,Beauty,Sunscreen,4,384.81,0.05,1462.28
+ORD00167,2025-04-26,East,Store,Home,Bedsheet,1,1081.45,0.15,919.23
+ORD00168,2025-10-06,West,Store,Fashion,Sneakers,1,1792.02,0.05,1702.42
+ORD00169,2025-04-15,South,Store,Electronics,Keyboard,2,1321.33,0.05,2510.53
+ORD00170,2025-01-03,East,Online,Electronics,Headphones,2,869.54,0.1,1565.17
+ORD00171,2025-04-15,West,Online,Fashion,Backpack,1,879.23,0.2,703.38
+ORD00172,2025-12-07,West,Store,Fashion,T-Shirt,4,546.99,0.0,2187.96
+ORD00173,2025-09-17,West,Online,Electronics,Keyboard,4,1341.47,0.0,5365.88
+ORD00174,2025-07-02,East,Store,Fashion,Sneakers,1,1865.98,0.1,1679.38
+ORD00175,2025-04-27,North,Online,Home,Water Bottle,1,312.63,0.2,250.1
+ORD00176,2025-09-03,East,Store,Electronics,Keyboard,2,1260.9,0.1,2269.62
+ORD00177,2025-03-03,East,Online,Home,Desk Lamp,2,838.76,0.15,1425.89
+ORD00178,2025-02-05,West,Online,Beauty,Moisturizer,4,324.82,0.05,1234.32
+ORD00179,2025-05-04,East,Online,Electronics,Headphones,2,948.38,0.0,1896.76
+ORD00180,2025-11-11,South,Online,Electronics,Mouse,1,531.25,0.05,504.69
+ORD00181,2025-03-15,South,Online,Home,Storage Box,3,332.07,0.1,896.59
+ORD00182,2025-03-22,West,Online,Home,Storage Box,2,328.64,0.1,591.55
+ORD00183,2025-09-13,West,Store,Electronics,Headphones,1,957.09,0.05,909.24
+ORD00184,2025-05-24,East,Online,Home,Bedsheet,4,1073.94,0.2,3436.61
+ORD00185,2025-01-03,North,Store,Electronics,Keyboard,3,1244.2,0.1,3359.34
+ORD00186,2025-01-10,North,Online,Fashion,Backpack,2,817.99,0.1,1472.38
+ORD00187,2025-02-27,West,Online,Home,Desk Lamp,4,851.19,0.1,3064.28
+ORD00188,2025-07-25,West,Online,Home,Desk Lamp,2,827.23,0.0,1654.46
+ORD00189,2025-02-04,North,Store,Beauty,Sunscreen,3,372.82,0.15,950.69
+ORD00190,2025-03-20,South,Online,Electronics,Keyboard,2,1321.28,0.0,2642.56
+ORD00191,2025-01-29,East,Online,Electronics,Keyboard,1,1278.93,0.0,1278.93
+ORD00192,2025-01-21,South,Online,Home,Water Bottle,1,290.47,0.0,290.47
+ORD00193,2025-01-19,South,Online,Beauty,Face Wash,4,183.07,0.0,732.28
+ORD00194,2025-10-03,East,Online,Beauty,Face Wash,4,211.73,0.05,804.57
+ORD00195,2025-12-01,West,Store,Home,Water Bottle,2,325.83,0.1,586.49
+ORD00196,2025-06-30,North,Store,Home,Bedsheet,3,1093.08,0.05,3115.28
+ORD00197,2025-10-19,South,Online,Electronics,Mouse,2,468.38,0.0,936.76
+ORD00198,2025-06-07,East,Online,Home,Bedsheet,2,1025.6,0.15,1743.52
+ORD00199,2025-04-17,North,Online,Home,Desk Lamp,2,809.86,0.05,1538.73
+ORD00200,2025-05-19,South,Online,Home,Storage Box,1,320.71,0.0,320.71
+ORD00201,2025-07-12,East,Store,Electronics,Power Bank,3,839.84,0.0,2519.52
+ORD00202,2025-01-20,East,Online,Fashion,Sneakers,4,1959.3,0.05,7445.34
+ORD00203,2025-01-31,South,Store,Electronics,Mouse,1,517.01,0.1,465.31
+ORD00204,2025-06-20,West,Store,Home,Water Bottle,1,269.43,0.1,242.49
+ORD00205,2025-06-08,North,Online,Home,Bedsheet,3,953.11,0.0,2859.33
+ORD00206,2025-12-18,South,Store,Beauty,Sunscreen,1,427.38,0.0,427.38
+ORD00207,2025-03-31,East,Store,Home,Water Bottle,1,317.6,0.05,301.72
+ORD00208,2025-05-16,South,Store,Home,Storage Box,4,343.25,0.0,1373.0
+ORD00209,2025-12-10,North,Store,Electronics,Mouse,2,536.36,0.0,1072.72
+ORD00210,2025-09-01,West,Online,Electronics,Mouse,3,486.7,0.1,1314.09
+ORD00211,2025-06-29,West,Store,Home,Bedsheet,1,927.0,0.0,927.0
+ORD00212,2025-10-23,South,Store,Home,Desk Lamp,1,874.81,0.0,874.81
+ORD00213,2025-03-16,East,Store,Fashion,Jeans,2,1182.47,0.0,2364.94
+ORD00214,2025-09-15,West,Store,Electronics,Mouse,1,479.22,0.15,407.34
+ORD00215,2025-12-08,North,Store,Beauty,Sunscreen,1,363.87,0.15,309.29
+ORD00216,2025-05-25,East,Online,Fashion,T-Shirt,3,493.51,0.0,1480.53
+ORD00217,2025-09-03,South,Store,Electronics,Mouse,2,545.34,0.0,1090.68
+ORD00218,2025-11-04,South,Online,Beauty,Sunscreen,3,434.38,0.0,1303.14
+ORD00219,2025-10-06,North,Online,Home,Bedsheet,4,1093.27,0.1,3935.77
+ORD00220,2025-05-23,South,Online,Home,Desk Lamp,1,733.44,0.0,733.44
+ORD00221,2025-11-11,East,Online,Beauty,Sunscreen,3,361.91,0.0,1085.73
+ORD00222,2025-12-08,West,Online,Home,Water Bottle,3,327.54,0.0,982.62
+ORD00223,2025-04-06,South,Online,Electronics,Headphones,1,911.33,0.15,774.63
+ORD00224,2025-08-14,North,Online,Beauty,Shampoo,4,267.13,0.15,908.24
+ORD00225,2025-04-29,North,Online,Electronics,Keyboard,2,1414.79,0.05,2688.1
+ORD00226,2025-08-27,West,Store,Home,Bedsheet,1,1033.54,0.05,981.86
+ORD00227,2025-08-03,North,Online,Electronics,Mouse,4,467.85,0.0,1871.4
+ORD00228,2025-12-30,North,Online,Home,Desk Lamp,2,796.81,0.05,1513.94
+ORD00229,2025-08-07,North,Store,Fashion,T-Shirt,1,512.73,0.0,512.73
+ORD00230,2025-01-23,South,Online,Home,Bedsheet,3,1063.38,0.1,2871.13
+ORD00231,2025-06-08,South,Store,Fashion,T-Shirt,4,512.08,0.0,2048.32
+ORD00232,2025-06-05,South,Online,Home,Storage Box,3,370.79,0.05,1056.75
+ORD00233,2025-05-17,South,Store,Electronics,Mouse,3,462.19,0.0,1386.57
+ORD00234,2025-02-10,West,Online,Electronics,Mouse,3,544.51,0.0,1633.53
+ORD00235,2025-11-02,North,Online,Home,Water Bottle,4,314.58,0.1,1132.49
+ORD00236,2025-04-10,North,Store,Electronics,Headphones,2,864.54,0.0,1729.08
+ORD00237,2025-02-09,North,Store,Electronics,Keyboard,2,1372.32,0.1,2470.18
+ORD00238,2025-05-12,North,Online,Electronics,Power Bank,2,747.28,0.05,1419.83
+ORD00239,2025-01-06,West,Online,Fashion,T-Shirt,2,476.33,0.0,952.66
+ORD00240,2025-10-06,South,Store,Electronics,Keyboard,3,1410.71,0.05,4020.52
+ORD00241,2025-07-04,North,Online,Beauty,Moisturizer,3,376.21,0.15,959.34
+ORD00242,2025-06-24,South,Online,Electronics,Power Bank,3,798.09,0.05,2274.56
+ORD00243,2025-01-26,East,Store,Beauty,Sunscreen,1,377.07,0.1,339.36
+ORD00244,2025-04-25,South,Store,Beauty,Sunscreen,1,391.15,0.0,391.15
+ORD00245,2025-03-23,West,Store,Home,Bedsheet,3,958.3,0.0,2874.9
+ORD00246,2025-11-01,West,Store,Home,Water Bottle,1,309.84,0.0,309.84
+ORD00247,2025-12-31,West,Online,Electronics,Power Bank,4,741.48,0.1,2669.33
+ORD00248,2025-04-07,West,Store,Beauty,Sunscreen,3,393.41,0.05,1121.22
+ORD00249,2025-09-04,South,Store,Fashion,Backpack,2,959.26,0.0,1918.52
+ORD00250,2025-03-17,West,Online,Electronics,Headphones,1,902.4,0.15,767.04
+ORD00251,2025-07-25,North,Store,Fashion,T-Shirt,2,467.95,0.0,935.9
+ORD00252,2025-09-09,North,Store,Fashion,Jeans,3,1314.82,0.05,3747.24
+ORD00253,2025-06-01,West,Online,Electronics,Power Bank,3,839.68,0.0,2519.04
+ORD00254,2025-04-16,South,Online,Home,Desk Lamp,1,846.31,0.15,719.36
+ORD00255,2025-07-07,West,Store,Electronics,Headphones,2,833.38,0.15,1416.75
+ORD00256,2025-01-13,South,Online,Home,Desk Lamp,2,744.98,0.1,1340.96
+ORD00257,2025-07-10,East,Online,Beauty,Shampoo,4,266.35,0.0,1065.4
+ORD00258,2025-10-05,East,Store,Fashion,T-Shirt,3,461.9,0.1,1247.13
+ORD00259,2025-01-17,South,Online,Home,Water Bottle,4,300.64,0.1,1082.3
+ORD00260,2025-03-28,South,Online,Electronics,Power Bank,4,799.46,0.05,3037.95
+ORD00261,2025-04-16,North,Online,Fashion,Sneakers,4,1707.87,0.1,6148.33
+ORD00262,2025-12-17,East,Online,Fashion,Backpack,2,938.89,0.15,1596.11
+ORD00263,2025-08-07,East,Online,Fashion,Backpack,2,986.5,0.0,1973.0
+ORD00264,2025-05-20,West,Store,Fashion,Jeans,3,1314.1,0.15,3350.95
+ORD00265,2025-12-13,West,Store,Home,Water Bottle,3,308.48,0.15,786.62
+ORD00266,2025-06-30,East,Online,Fashion,T-Shirt,3,454.61,0.0,1363.83
+ORD00267,2025-07-16,East,Store,Home,Desk Lamp,4,727.23,0.1,2618.03
+ORD00268,2025-03-20,West,Online,Beauty,Moisturizer,2,351.18,0.1,632.12
+ORD00269,2025-05-16,North,Online,Electronics,Keyboard,4,1353.56,0.1,4872.82
+ORD00270,2025-08-22,South,Online,Home,Storage Box,1,328.17,0.15,278.94
+ORD00271,2025-09-05,West,Online,Fashion,T-Shirt,1,546.14,0.15,464.22
+ORD00272,2025-02-02,East,Online,Electronics,Power Bank,1,738.29,0.0,738.29
+ORD00273,2025-01-14,East,Store,Electronics,Mouse,4,507.01,0.1,1825.24
+ORD00274,2025-09-18,North,Online,Home,Storage Box,4,345.33,0.0,1381.32
+ORD00275,2025-10-19,West,Store,Fashion,Sneakers,2,1674.34,0.0,3348.68
+ORD00276,2025-01-29,West,Store,Beauty,Sunscreen,4,420.15,0.0,1680.6
+ORD00277,2025-05-04,South,Store,Beauty,Face Wash,2,201.74,0.0,403.48
+ORD00278,2025-02-19,South,Online,Fashion,Backpack,4,933.8,0.1,3361.68
+ORD00279,2025-05-01,South,Online,Home,Water Bottle,2,274.29,0.0,548.58
+ORD00280,2025-07-19,North,Store,Beauty,Moisturizer,2,367.18,0.05,697.64
+ORD00281,2025-12-31,West,Online,Beauty,Sunscreen,2,401.29,0.1,722.32
+ORD00282,2025-12-03,East,Online,Home,Storage Box,3,348.55,0.05,993.37
+ORD00283,2025-08-24,South,Store,Electronics,Keyboard,1,1193.83,0.0,1193.83
+ORD00284,2025-07-28,West,Store,Electronics,Keyboard,1,1209.18,0.15,1027.8
+ORD00285,2025-02-25,East,Online,Home,Desk Lamp,3,784.98,0.1,2119.45
+ORD00286,2025-11-07,West,Online,Fashion,T-Shirt,2,548.78,0.0,1097.56
+ORD00287,2025-02-09,South,Store,Electronics,Mouse,3,548.25,0.2,1315.8
+ORD00288,2025-03-16,West,Online,Beauty,Shampoo,2,250.42,0.15,425.71
+ORD00289,2025-12-17,West,Online,Beauty,Moisturizer,4,377.35,0.1,1358.46
+ORD00290,2025-07-04,South,Online,Fashion,Jeans,1,1231.77,0.05,1170.18
+ORD00291,2025-12-26,West,Store,Home,Storage Box,1,327.27,0.15,278.18
+ORD00292,2025-01-08,South,Online,Fashion,Jeans,1,1154.96,0.0,1154.96
+ORD00293,2025-01-09,West,Store,Electronics,Headphones,1,913.69,0.0,913.69
+ORD00294,2025-06-11,East,Online,Home,Bedsheet,3,913.45,0.15,2329.3
+ORD00295,2025-11-24,South,Store,Electronics,Mouse,4,503.94,0.0,2015.76
+ORD00296,2025-12-14,North,Online,Fashion,T-Shirt,4,498.41,0.0,1993.64
+ORD00297,2025-05-12,North,Store,Electronics,Mouse,1,484.25,0.1,435.82
+ORD00298,2025-10-11,West,Online,Fashion,T-Shirt,3,529.99,0.1,1430.97
+ORD00299,2025-07-29,North,Online,Fashion,Backpack,1,816.75,0.0,816.75
+ORD00300,2025-12-04,West,Store,Beauty,Moisturizer,3,328.15,0.15,836.78
+ORD00301,2025-03-13,East,Online,Beauty,Shampoo,1,262.1,0.2,209.68
+ORD00302,2025-11-07,North,Online,Electronics,Power Bank,1,817.19,0.1,735.47
+ORD00303,2025-03-08,North,Online,Electronics,Mouse,3,456.59,0.1,1232.79
+ORD00304,2025-12-20,West,Online,Home,Bedsheet,4,1045.58,0.05,3973.2
+ORD00305,2025-12-12,North,Store,Home,Storage Box,4,365.34,0.0,1461.36
+ORD00306,2025-08-14,South,Store,Electronics,Power Bank,3,867.18,0.0,2601.54
+ORD00307,2025-04-24,North,Store,Electronics,Keyboard,1,1344.26,0.0,1344.26
+ORD00308,2025-05-03,East,Online,Electronics,Headphones,3,961.16,0.05,2739.31
+ORD00309,2025-09-09,West,Online,Beauty,Moisturizer,3,322.19,0.15,821.58
+ORD00310,2025-01-18,North,Online,Fashion,Jeans,1,1147.83,0.0,1147.83
+ORD00311,2025-04-22,South,Online,Home,Desk Lamp,2,724.22,0.1,1303.6
+ORD00312,2025-04-01,South,Online,Electronics,Keyboard,2,1287.71,0.05,2446.65
+ORD00313,2025-10-04,North,Online,Home,Water Bottle,3,270.41,0.05,770.67
+ORD00314,2025-12-10,South,Online,Fashion,Jeans,4,1084.44,0.1,3903.98
+ORD00315,2025-09-27,North,Online,Fashion,Backpack,3,976.16,0.2,2342.78
+ORD00316,2025-05-03,North,Store,Electronics,Headphones,4,986.68,0.0,3946.72
+ORD00317,2025-01-07,West,Store,Home,Water Bottle,2,327.59,0.05,622.42
+ORD00318,2025-07-03,East,Online,Electronics,Headphones,4,825.41,0.05,3136.56
+ORD00319,2025-03-01,West,Store,Beauty,Sunscreen,2,399.36,0.15,678.91
+ORD00320,2025-07-13,West,Online,Home,Desk Lamp,2,875.15,0.0,1750.3
+ORD00321,2025-07-05,West,Online,Home,Storage Box,1,361.57,0.0,361.57
+ORD00322,2025-09-19,East,Online,Home,Storage Box,2,346.66,0.05,658.65
+ORD00323,2025-07-26,West,Online,Electronics,Headphones,4,870.71,0.0,3482.84
+ORD00324,2025-02-17,South,Store,Fashion,Jeans,2,1272.61,0.15,2163.44
+ORD00325,2025-02-10,North,Online,Fashion,Backpack,4,870.51,0.0,3482.04
+ORD00326,2025-01-06,West,Online,Fashion,Backpack,2,975.89,0.0,1951.78
+ORD00327,2025-04-10,North,Online,Electronics,Keyboard,2,1177.62,0.0,2355.24
+ORD00328,2025-04-30,West,Store,Home,Water Bottle,2,274.47,0.0,548.94
+ORD00329,2025-12-07,South,Store,Beauty,Moisturizer,4,349.29,0.05,1327.3
+ORD00330,2025-11-23,South,Online,Beauty,Moisturizer,2,344.42,0.1,619.96
+ORD00331,2025-01-14,South,Online,Beauty,Moisturizer,1,383.5,0.1,345.15
+ORD00332,2025-10-19,West,Online,Fashion,T-Shirt,3,509.22,0.15,1298.51
+ORD00333,2025-12-21,North,Store,Home,Bedsheet,1,988.65,0.0,988.65
+ORD00334,2025-11-23,North,Online,Electronics,Keyboard,4,1279.77,0.0,5119.08
+ORD00335,2025-08-11,North,Store,Electronics,Keyboard,3,1208.54,0.05,3444.34
+ORD00336,2025-12-20,East,Online,Electronics,Mouse,3,527.42,0.2,1265.81
+ORD00337,2025-04-26,East,Online,Home,Storage Box,1,371.21,0.1,334.09
+ORD00338,2025-09-21,South,Online,Fashion,Jeans,2,1093.21,0.1,1967.78
+ORD00339,2025-05-26,East,Online,Home,Desk Lamp,2,825.04,0.0,1650.08
+ORD00340,2025-08-03,West,Online,Home,Bedsheet,1,1042.57,0.05,990.44
+ORD00341,2025-10-09,West,Online,Beauty,Sunscreen,2,428.73,0.05,814.59
+ORD00342,2025-12-12,North,Online,Beauty,Sunscreen,3,384.21,0.05,1095.0
+ORD00343,2025-08-12,West,Store,Electronics,Mouse,4,474.38,0.1,1707.77
+ORD00344,2025-08-28,South,Store,Home,Water Bottle,3,274.72,0.15,700.54
+ORD00345,2025-06-20,West,Online,Electronics,Power Bank,2,777.96,0.05,1478.12
+ORD00346,2025-05-21,South,Online,Electronics,Keyboard,3,1220.27,0.0,3660.81
+ORD00347,2025-04-16,East,Online,Home,Storage Box,3,367.98,0.05,1048.74
+ORD00348,2025-10-17,South,Store,Beauty,Shampoo,4,227.02,0.05,862.68
+ORD00349,2025-09-15,North,Store,Home,Water Bottle,1,302.71,0.0,302.71
+ORD00350,2025-08-18,East,Store,Beauty,Sunscreen,3,407.97,0.1,1101.52
+ORD00351,2025-10-01,North,Online,Electronics,Headphones,3,847.99,0.15,2162.37
+ORD00352,2025-09-14,East,Store,Home,Storage Box,3,328.36,0.0,985.08
+ORD00353,2025-08-03,West,Online,Electronics,Keyboard,2,1421.64,0.1,2558.95
+ORD00354,2025-09-23,South,Store,Electronics,Mouse,1,453.41,0.0,453.41
+ORD00355,2025-02-03,North,Online,Fashion,T-Shirt,2,497.61,0.05,945.46
+ORD00356,2025-11-24,North,Online,Fashion,Jeans,3,1317.7,0.0,3953.1
+ORD00357,2025-10-28,East,Online,Home,Water Bottle,2,279.54,0.1,503.17
+ORD00358,2025-05-28,East,Online,Electronics,Keyboard,1,1189.96,0.0,1189.96
+ORD00359,2025-02-26,East,Online,Electronics,Headphones,3,898.64,0.1,2426.33
+ORD00360,2025-09-09,South,Online,Home,Desk Lamp,1,857.84,0.05,814.95
+ORD00361,2025-01-03,West,Store,Electronics,Mouse,1,521.74,0.0,521.74
+ORD00362,2025-02-02,East,Online,Beauty,Shampoo,1,225.28,0.0,225.28
+ORD00363,2025-01-11,East,Online,Home,Bedsheet,2,1058.05,0.05,2010.29
+ORD00364,2025-01-19,South,Store,Beauty,Shampoo,4,247.89,0.15,842.83
+ORD00365,2025-04-07,West,Online,Electronics,Power Bank,2,777.68,0.05,1477.59
+ORD00366,2025-05-14,South,Online,Electronics,Keyboard,4,1208.05,0.15,4107.37
+ORD00367,2025-07-28,West,Store,Fashion,Sneakers,4,1704.57,0.0,6818.28
+ORD00368,2025-01-17,South,Store,Beauty,Face Wash,2,208.87,0.0,417.74
+ORD00369,2025-12-21,West,Online,Home,Storage Box,1,355.64,0.2,284.51
+ORD00370,2025-08-06,East,Store,Fashion,Jeans,3,1269.09,0.1,3426.54
+ORD00371,2025-07-14,South,Store,Electronics,Mouse,3,478.78,0.0,1436.34
+ORD00372,2025-07-16,West,Online,Home,Bedsheet,1,996.43,0.0,996.43
+ORD00373,2025-10-02,West,Store,Electronics,Power Bank,4,738.89,0.0,2955.56
+ORD00374,2025-01-26,South,Store,Fashion,Sneakers,1,1868.03,0.1,1681.23
+ORD00375,2025-03-11,South,Store,Fashion,Sneakers,3,1735.12,0.1,4684.82
+ORD00376,2025-10-03,West,Online,Home,Bedsheet,3,1098.43,0.0,3295.29
+ORD00377,2025-11-07,South,Store,Home,Bedsheet,3,908.9,0.05,2590.36
+ORD00378,2025-08-23,North,Store,Fashion,Backpack,1,951.19,0.1,856.07
+ORD00379,2025-07-22,West,Store,Electronics,Headphones,2,903.93,0.15,1536.68
+ORD00380,2025-09-25,South,Online,Electronics,Mouse,1,531.68,0.1,478.51
+ORD00381,2025-04-07,West,Online,Home,Bedsheet,4,1043.62,0.05,3965.76
+ORD00382,2025-05-17,West,Online,Electronics,Keyboard,1,1414.39,0.05,1343.67
+ORD00383,2025-10-20,West,Store,Home,Water Bottle,4,292.02,0.1,1051.27
+ORD00384,2025-05-27,East,Online,Beauty,Sunscreen,1,363.17,0.15,308.69
+ORD00385,2025-03-14,South,Store,Fashion,Backpack,1,956.44,0.05,908.62
+ORD00386,2025-04-12,East,Online,Beauty,Face Wash,3,181.22,0.15,462.11
+ORD00387,2025-04-03,West,Store,Fashion,Sneakers,2,1770.13,0.0,3540.26
+ORD00388,2025-03-24,West,Online,Electronics,Headphones,1,907.74,0.0,907.74
+ORD00389,2025-12-18,East,Store,Home,Bedsheet,3,1081.36,0.0,3244.08
+ORD00390,2025-08-15,West,Store,Fashion,Sneakers,3,1849.09,0.1,4992.54
+ORD00391,2025-10-22,North,Online,Fashion,T-Shirt,4,486.75,0.0,1947.0
+ORD00392,2025-04-02,East,Online,Home,Storage Box,4,350.92,0.05,1333.5
+ORD00393,2025-02-09,East,Online,Home,Bedsheet,2,1007.65,0.05,1914.54
+ORD00394,2025-01-10,West,Store,Fashion,Backpack,4,856.28,0.05,3253.86
+ORD00395,2025-04-28,West,Online,Fashion,T-Shirt,3,500.65,0.1,1351.76
+ORD00396,2025-12-30,South,Store,Fashion,Jeans,1,1082.89,0.1,974.6
+ORD00397,2025-12-06,East,Online,Home,Water Bottle,3,310.76,0.15,792.44
+ORD00398,2025-01-29,North,Online,Beauty,Face Wash,2,186.85,0.0,373.7
+ORD00399,2025-08-21,South,Online,Electronics,Headphones,2,881.45,0.1,1586.61
+ORD00400,2025-11-30,East,Store,Electronics,Power Bank,3,733.28,0.05,2089.85
+ORD00401,2025-06-29,West,Store,Home,Bedsheet,3,990.36,0.1,2673.97
+ORD00402,2025-09-01,South,Online,Electronics,Headphones,4,872.25,0.15,2965.65
+ORD00403,2025-05-18,East,Store,Fashion,T-Shirt,2,498.43,0.0,996.86
+ORD00404,2025-12-17,South,Online,Beauty,Sunscreen,4,377.32,0.15,1282.89
+ORD00405,2025-12-29,North,Store,Fashion,Jeans,2,1148.3,0.0,2296.6
+ORD00406,2025-07-10,West,Store,Fashion,T-Shirt,3,491.87,0.05,1401.83
+ORD00407,2025-04-15,West,Store,Electronics,Mouse,3,524.95,0.1,1417.37
+ORD00408,2025-10-19,East,Online,Fashion,Sneakers,4,1858.22,0.15,6317.95
+ORD00409,2025-03-18,South,Online,Beauty,Moisturizer,3,345.71,0.15,881.56
+ORD00410,2025-11-03,West,Online,Electronics,Keyboard,2,1272.12,0.05,2417.03
+ORD00411,2025-05-23,South,Online,Beauty,Moisturizer,4,318.99,0.1,1148.36
+ORD00412,2025-06-22,North,Store,Home,Desk Lamp,2,812.1,0.05,1542.99
+ORD00413,2025-04-10,South,Online,Fashion,T-Shirt,2,529.0,0.15,899.3
+ORD00414,2025-03-29,North,Store,Fashion,T-Shirt,2,516.11,0.0,1032.22
+ORD00415,2025-03-07,South,Online,Home,Water Bottle,4,328.12,0.15,1115.61
+ORD00416,2025-11-14,North,Store,Home,Water Bottle,4,310.29,0.05,1179.1
+ORD00417,2025-05-09,South,Store,Fashion,T-Shirt,2,538.17,0.0,1076.34
+ORD00418,2025-04-02,West,Online,Electronics,Headphones,2,834.18,0.15,1418.11
+ORD00419,2025-12-03,North,Online,Beauty,Moisturizer,1,352.94,0.05,335.29
+ORD00420,2025-09-28,North,Store,Electronics,Power Bank,2,844.5,0.0,1689.0
+ORD00421,2025-07-21,North,Online,Electronics,Mouse,2,504.49,0.0,1008.98
+ORD00422,2025-09-15,East,Online,Home,Desk Lamp,2,811.03,0.0,1622.06
+ORD00423,2025-10-10,North,Online,Fashion,Sneakers,2,1900.74,0.0,3801.48
+ORD00424,2025-09-22,East,Store,Electronics,Headphones,1,959.66,0.0,959.66
+ORD00425,2025-06-09,East,Online,Beauty,Shampoo,3,257.67,0.05,734.36
+ORD00426,2025-01-27,South,Store,Home,Storage Box,1,380.05,0.05,361.05
+ORD00427,2025-02-26,South,Online,Beauty,Moisturizer,1,369.91,0.15,314.42
+ORD00428,2025-07-07,West,Online,Fashion,T-Shirt,3,475.02,0.0,1425.06
+ORD00429,2025-03-29,North,Store,Fashion,T-Shirt,2,470.72,0.1,847.3
+ORD00430,2025-11-02,East,Store,Home,Storage Box,3,319.34,0.1,862.22
+ORD00431,2025-10-02,East,Online,Fashion,Backpack,3,872.62,0.1,2356.07
+ORD00432,2025-08-06,West,Store,Electronics,Power Bank,2,738.12,0.0,1476.24
+ORD00433,2025-03-17,West,Online,Electronics,Power Bank,1,726.29,0.15,617.35
+ORD00434,2025-04-14,East,Online,Fashion,Backpack,3,916.39,0.05,2611.71
+ORD00435,2025-12-06,North,Online,Fashion,Backpack,1,980.96,0.2,784.77
+ORD00436,2025-09-26,North,Store,Beauty,Shampoo,3,235.15,0.05,670.18
+ORD00437,2025-07-10,West,Store,Fashion,Jeans,3,1234.93,0.0,3704.79
+ORD00438,2025-06-09,South,Online,Home,Desk Lamp,3,758.31,0.0,2274.93
+ORD00439,2025-04-12,South,Online,Electronics,Headphones,4,876.79,0.05,3331.8
+ORD00440,2025-12-09,South,Online,Fashion,Jeans,2,1237.58,0.05,2351.4
+ORD00441,2025-06-01,West,Online,Home,Storage Box,3,336.28,0.0,1008.84
+ORD00442,2025-12-06,North,Online,Fashion,Jeans,2,1087.79,0.1,1958.02
+ORD00443,2025-02-22,North,Online,Electronics,Power Bank,1,753.74,0.0,753.74
+ORD00444,2025-02-04,North,Online,Electronics,Keyboard,1,1311.91,0.0,1311.91
+ORD00445,2025-03-12,East,Store,Electronics,Keyboard,4,1197.24,0.0,4788.96
+ORD00446,2025-12-27,West,Store,Fashion,T-Shirt,3,457.93,0.2,1099.03
+ORD00447,2025-06-06,North,Store,Home,Water Bottle,2,324.79,0.0,649.58
+ORD00448,2025-01-22,South,Online,Beauty,Sunscreen,3,432.74,0.1,1168.4
+ORD00449,2025-10-28,East,Online,Home,Water Bottle,3,296.38,0.0,889.14
+ORD00450,2025-12-31,South,Online,Fashion,T-Shirt,4,449.85,0.0,1799.4
+ORD00451,2025-05-05,South,Online,Fashion,Jeans,3,1220.14,0.05,3477.4
+ORD00452,2025-11-18,West,Online,Fashion,Backpack,3,929.0,0.05,2647.65
+ORD00453,2025-02-17,West,Online,Electronics,Mouse,1,547.57,0.0,547.57
+ORD00454,2025-04-29,East,Online,Home,Bedsheet,1,1058.61,0.2,846.89
+ORD00455,2025-03-13,West,Online,Fashion,T-Shirt,1,540.26,0.05,513.25
+ORD00456,2025-11-30,West,Store,Electronics,Keyboard,3,1376.23,0.2,3302.95
+ORD00457,2025-02-27,West,Online,Electronics,Power Bank,3,770.31,0.0,2310.93
+ORD00458,2025-02-16,South,Store,Fashion,Backpack,2,976.42,0.05,1855.2
+ORD00459,2025-10-30,West,Store,Fashion,T-Shirt,3,536.43,0.1,1448.36
+ORD00460,2025-03-30,West,Store,Electronics,Keyboard,3,1184.87,0.05,3376.88
+ORD00461,2025-11-13,North,Store,Fashion,Sneakers,4,1730.47,0.05,6575.79
+ORD00462,2025-12-24,South,Online,Electronics,Mouse,4,458.89,0.15,1560.23
+ORD00463,2025-07-14,West,Store,Fashion,T-Shirt,1,526.39,0.1,473.75
+ORD00464,2025-11-21,West,Store,Electronics,Headphones,2,946.12,0.1,1703.02
+ORD00465,2025-05-26,South,Online,Beauty,Face Wash,1,192.08,0.0,192.08
+ORD00466,2025-04-25,East,Store,Fashion,Jeans,1,1112.98,0.0,1112.98
+ORD00467,2025-05-20,East,Store,Home,Desk Lamp,4,729.4,0.0,2917.6
+ORD00468,2025-01-02,North,Store,Fashion,T-Shirt,4,467.49,0.1,1682.96
+ORD00469,2025-03-06,South,Store,Fashion,Jeans,2,1258.83,0.2,2014.13
+ORD00470,2025-11-20,South,Store,Electronics,Keyboard,1,1194.44,0.1,1075.0
+ORD00471,2025-07-04,South,Online,Home,Desk Lamp,3,743.34,0.0,2230.02
+ORD00472,2025-11-19,North,Online,Electronics,Keyboard,1,1266.24,0.05,1202.93
+ORD00473,2025-01-26,South,Store,Fashion,T-Shirt,2,450.72,0.2,721.15
+ORD00474,2025-05-04,West,Online,Beauty,Sunscreen,3,407.85,0.1,1101.2
+ORD00475,2025-07-16,West,Online,Electronics,Headphones,3,949.51,0.1,2563.68
+ORD00476,2025-12-02,East,Store,Home,Desk Lamp,4,858.9,0.15,2920.26
+ORD00477,2025-08-14,West,Store,Home,Bedsheet,1,915.8,0.05,870.01
+ORD00478,2025-12-17,South,Online,Electronics,Keyboard,1,1366.77,0.1,1230.09
+ORD00479,2025-09-06,South,Store,Fashion,Jeans,1,1303.96,0.0,1303.96
+ORD00480,2025-08-19,West,Online,Home,Desk Lamp,2,744.59,0.1,1340.26
+ORD00481,2025-01-23,West,Online,Electronics,Power Bank,2,772.03,0.05,1466.86
+ORD00482,2025-09-09,East,Online,Electronics,Headphones,3,978.82,0.05,2789.64
+ORD00483,2025-07-25,South,Online,Electronics,Keyboard,3,1366.81,0.15,3485.37
+ORD00484,2025-03-05,East,Store,Home,Water Bottle,3,328.66,0.0,985.98
+ORD00485,2025-05-03,South,Online,Fashion,T-Shirt,3,534.77,0.0,1604.31
+ORD00486,2025-03-09,West,Store,Electronics,Headphones,2,868.75,0.0,1737.5
+ORD00487,2025-01-20,South,Store,Home,Bedsheet,4,1091.78,0.0,4367.12
+ORD00488,2025-03-10,East,Store,Electronics,Mouse,1,456.75,0.1,411.08
+ORD00489,2025-02-16,North,Online,Fashion,Backpack,4,931.01,0.0,3724.04
+ORD00490,2025-12-09,West,Online,Home,Bedsheet,3,950.51,0.05,2708.95
+ORD00491,2025-07-30,West,Online,Electronics,Power Bank,3,857.18,0.0,2571.54
+ORD00492,2025-09-13,North,Online,Fashion,Jeans,2,1234.46,0.05,2345.47
+ORD00493,2025-10-24,South,Store,Electronics,Mouse,4,525.1,0.15,1785.34
+ORD00494,2025-01-02,West,Online,Home,Bedsheet,1,911.6,0.0,911.6
+ORD00495,2025-11-08,North,Online,Fashion,Sneakers,4,1831.46,0.0,7325.84
+ORD00496,2025-05-01,South,Store,Electronics,Mouse,1,476.47,0.15,405.0
+ORD00497,2025-04-18,North,Online,Electronics,Power Bank,4,827.31,0.0,3309.24
+ORD00498,2025-07-09,West,Store,Electronics,Mouse,1,459.07,0.0,459.07
+ORD00499,2025-12-12,East,Online,Electronics,Headphones,2,867.01,0.15,1473.92
+ORD00500,2025-07-23,East,Online,Electronics,Mouse,4,483.58,0.15,1644.17
+ORD00501,2025-09-04,South,Online,Beauty,Shampoo,3,237.59,0.05,677.13
+ORD00502,2025-07-26,South,Online,Home,Water Bottle,2,271.67,0.0,543.34
+ORD00503,2025-12-24,East,Online,Home,Bedsheet,2,944.67,0.0,1889.34
+ORD00504,2025-08-06,South,Store,Beauty,Sunscreen,2,410.3,0.1,738.54
+ORD00505,2025-08-20,West,Online,Home,Desk Lamp,3,770.85,0.0,2312.55
+ORD00506,2025-03-11,North,Online,Electronics,Mouse,1,512.85,0.1,461.57
+ORD00507,2025-07-19,North,Store,Home,Desk Lamp,2,834.23,0.1,1501.61
+ORD00508,2025-07-01,East,Online,Fashion,Jeans,4,1194.02,0.0,4776.08
+ORD00509,2025-12-03,West,Store,Electronics,Power Bank,4,833.95,0.0,3335.8
+ORD00510,2025-12-07,South,Online,Electronics,Headphones,1,977.56,0.05,928.68
+ORD00511,2025-10-16,West,Online,Electronics,Headphones,3,827.4,0.0,2482.2
+ORD00512,2025-10-20,North,Store,Fashion,Jeans,1,1224.01,0.15,1040.41
+ORD00513,2025-09-11,West,Online,Home,Storage Box,1,380.0,0.0,380.0
+ORD00514,2025-07-11,North,Online,Home,Water Bottle,2,321.91,0.0,643.82
+ORD00515,2025-06-14,South,Store,Beauty,Moisturizer,1,321.33,0.05,305.26
+ORD00516,2025-05-24,West,Online,Fashion,Backpack,2,815.01,0.0,1630.02
+ORD00517,2025-07-25,South,Online,Home,Desk Lamp,2,808.68,0.05,1536.49
+ORD00518,2025-08-02,West,Store,Home,Storage Box,2,355.73,0.0,711.46
+ORD00519,2025-07-12,East,Online,Fashion,Jeans,1,1184.86,0.15,1007.13
+ORD00520,2025-06-04,North,Store,Home,Water Bottle,3,269.71,0.15,687.76
+ORD00521,2025-07-08,South,Online,Electronics,Headphones,4,974.95,0.1,3509.82
+ORD00522,2025-06-10,South,Store,Beauty,Face Wash,3,189.79,0.0,569.37
+ORD00523,2025-09-24,South,Store,Electronics,Headphones,3,975.76,0.0,2927.28
+ORD00524,2025-11-01,East,Store,Electronics,Headphones,3,903.21,0.15,2303.19
+ORD00525,2025-10-15,West,Online,Home,Desk Lamp,2,799.95,0.0,1599.9
+ORD00526,2025-04-20,South,Online,Electronics,Mouse,2,472.26,0.1,850.07
+ORD00527,2025-02-10,West,Online,Beauty,Moisturizer,4,337.99,0.1,1216.76
+ORD00528,2025-11-17,South,Online,Electronics,Keyboard,4,1409.23,0.15,4791.38
+ORD00529,2025-12-28,West,Online,Beauty,Moisturizer,1,319.4,0.1,287.46
+ORD00530,2025-04-07,North,Store,Fashion,Jeans,2,1124.15,0.0,2248.3
+ORD00531,2025-12-09,South,Online,Home,Water Bottle,3,314.34,0.0,943.02
+ORD00532,2025-01-13,East,Store,Electronics,Power Bank,1,877.44,0.1,789.7
+ORD00533,2025-05-08,West,Store,Electronics,Headphones,4,890.22,0.1,3204.79
+ORD00534,2025-08-15,East,Online,Fashion,T-Shirt,1,479.17,0.0,479.17
+ORD00535,2025-09-09,East,Store,Home,Bedsheet,3,980.92,0.1,2648.48
+ORD00536,2025-07-25,East,Online,Beauty,Moisturizer,2,344.96,0.1,620.93
+ORD00537,2025-10-16,North,Store,Fashion,T-Shirt,3,516.6,0.1,1394.82
+ORD00538,2025-11-09,South,Store,Electronics,Headphones,4,918.78,0.0,3675.12
+ORD00539,2025-12-21,West,Store,Fashion,Jeans,2,1283.94,0.05,2439.49
+ORD00540,2025-07-26,South,Online,Fashion,Backpack,1,898.38,0.15,763.62
+ORD00541,2025-06-12,South,Store,Beauty,Shampoo,3,273.3,0.2,655.92
+ORD00542,2025-07-18,East,Online,Electronics,Power Bank,1,841.41,0.05,799.34
+ORD00543,2025-12-07,East,Online,Home,Bedsheet,3,985.48,0.0,2956.44
+ORD00544,2025-01-07,South,Store,Electronics,Headphones,4,894.23,0.0,3576.92
+ORD00545,2025-05-05,North,Store,Electronics,Mouse,3,464.51,0.0,1393.53
+ORD00546,2025-05-01,East,Online,Electronics,Power Bank,1,794.36,0.05,754.64
+ORD00547,2025-02-23,West,Store,Beauty,Moisturizer,4,352.71,0.0,1410.84
+ORD00548,2025-12-04,South,Online,Home,Storage Box,3,357.56,0.05,1019.05
+ORD00549,2025-10-14,North,Store,Beauty,Sunscreen,1,436.77,0.15,371.25
+ORD00550,2025-10-06,North,Online,Home,Bedsheet,1,927.16,0.0,927.16
+ORD00551,2025-02-26,South,Store,Home,Water Bottle,4,284.45,0.1,1024.02
+ORD00552,2025-09-21,North,Online,Home,Water Bottle,3,323.83,0.15,825.77
+ORD00553,2025-03-25,West,Online,Fashion,Jeans,2,1271.87,0.0,2543.74
+ORD00554,2025-11-14,North,Online,Beauty,Sunscreen,3,429.55,0.2,1030.92
+ORD00555,2025-10-09,West,Online,Electronics,Headphones,3,848.66,0.15,2164.08
+ORD00556,2025-03-24,South,Store,Electronics,Headphones,2,927.06,0.0,1854.12
+ORD00557,2025-11-04,East,Store,Fashion,Backpack,3,874.82,0.0,2624.46
+ORD00558,2025-06-14,South,Store,Electronics,Keyboard,3,1386.17,0.1,3742.66
+ORD00559,2025-10-03,South,Online,Fashion,Sneakers,3,1687.38,0.0,5062.14
+ORD00560,2025-01-23,South,Online,Fashion,Sneakers,2,1914.9,0.0,3829.8
+ORD00561,2025-06-10,South,Online,Electronics,Mouse,1,530.52,0.0,530.52
+ORD00562,2025-04-01,West,Online,Home,Water Bottle,2,320.48,0.0,640.96
+ORD00563,2025-11-21,East,Online,Electronics,Power Bank,2,732.35,0.0,1464.7
+ORD00564,2025-11-28,West,Online,Electronics,Keyboard,4,1400.33,0.1,5041.19
+ORD00565,2025-11-19,South,Online,Electronics,Keyboard,1,1267.82,0.1,1141.04
+ORD00566,2025-10-16,South,Online,Home,Desk Lamp,4,859.45,0.0,3437.8
+ORD00567,2025-09-23,West,Online,Electronics,Headphones,3,839.85,0.05,2393.57
+ORD00568,2025-12-14,West,Store,Home,Desk Lamp,2,817.4,0.05,1553.06
+ORD00569,2025-04-14,West,Online,Electronics,Power Bank,3,839.26,0.05,2391.89
+ORD00570,2025-11-19,South,Online,Home,Desk Lamp,3,758.1,0.1,2046.87
+ORD00571,2025-11-18,East,Store,Electronics,Mouse,2,515.98,0.05,980.36
+ORD00572,2025-10-03,South,Store,Beauty,Shampoo,3,266.54,0.15,679.68
+ORD00573,2025-09-04,North,Store,Beauty,Shampoo,2,255.89,0.05,486.19
+ORD00574,2025-12-18,South,Store,Fashion,Sneakers,4,1708.66,0.1,6151.18
+ORD00575,2025-09-24,West,Store,Beauty,Moisturizer,3,354.52,0.0,1063.56
+ORD00576,2025-06-11,East,Online,Fashion,Sneakers,4,1695.09,0.0,6780.36
+ORD00577,2025-10-06,West,Online,Electronics,Headphones,3,854.08,0.15,2177.9
+ORD00578,2025-06-14,North,Online,Home,Desk Lamp,4,839.16,0.05,3188.81
+ORD00579,2025-06-24,West,Online,Electronics,Headphones,4,838.78,0.2,2684.1
+ORD00580,2025-10-16,South,Store,Electronics,Keyboard,2,1302.26,0.0,2604.52
+ORD00581,2025-06-21,North,Store,Beauty,Moisturizer,4,361.61,0.15,1229.47
+ORD00582,2025-10-04,East,Store,Electronics,Power Bank,4,872.8,0.0,3491.2
+ORD00583,2025-07-12,North,Store,Electronics,Keyboard,3,1410.16,0.2,3384.38
+ORD00584,2025-04-29,South,Store,Electronics,Headphones,3,813.29,0.0,2439.87
+ORD00585,2025-02-17,West,Online,Fashion,Jeans,4,1178.68,0.0,4714.72
+ORD00586,2025-01-08,South,Store,Electronics,Headphones,2,837.41,0.1,1507.34
+ORD00587,2025-03-22,North,Online,Fashion,Sneakers,3,1668.59,0.1,4505.19
+ORD00588,2025-04-13,South,Store,Home,Water Bottle,1,310.11,0.15,263.59
+ORD00589,2025-04-15,West,Store,Home,Storage Box,1,364.56,0.05,346.33
+ORD00590,2025-06-23,North,Online,Fashion,Jeans,3,1228.0,0.05,3499.8
+ORD00591,2025-06-09,South,Store,Home,Storage Box,3,316.89,0.1,855.6
+ORD00592,2025-08-10,South,Store,Fashion,Jeans,1,1309.09,0.05,1243.64
+ORD00593,2025-12-09,North,Store,Electronics,Headphones,2,885.34,0.0,1770.68
+ORD00594,2025-10-21,West,Online,Electronics,Keyboard,2,1282.77,0.1,2308.99
+ORD00595,2025-07-22,South,Online,Electronics,Power Bank,3,774.02,0.15,1973.75
+ORD00596,2025-06-20,West,Online,Fashion,Jeans,3,1167.98,0.0,3503.94
+ORD00597,2025-02-22,North,Store,Beauty,Shampoo,2,224.2,0.2,358.72
+ORD00598,2025-09-18,West,Store,Beauty,Face Wash,2,197.55,0.2,316.08
+ORD00599,2025-11-04,North,Online,Beauty,Sunscreen,4,379.43,0.0,1517.72
+ORD00600,2025-08-15,West,Online,Beauty,Shampoo,4,239.59,0.05,910.44
+ORD00601,2025-02-08,South,Store,Electronics,Mouse,4,519.45,0.05,1973.91
+ORD00602,2025-07-19,North,Store,Beauty,Moisturizer,3,371.33,0.05,1058.29
+ORD00603,2025-12-03,South,Online,Home,Storage Box,2,335.38,0.05,637.22
+ORD00604,2025-11-13,West,Online,Electronics,Mouse,4,483.63,0.15,1644.34
+ORD00605,2025-08-27,South,Online,Home,Storage Box,4,323.79,0.15,1100.89
+ORD00606,2025-07-01,South,Online,Electronics,Mouse,3,475.4,0.0,1426.2
+ORD00607,2025-04-29,West,Store,Electronics,Keyboard,1,1217.33,0.0,1217.33
+ORD00608,2025-02-03,North,Store,Electronics,Mouse,3,536.5,0.0,1609.5
+ORD00609,2025-03-15,East,Online,Beauty,Sunscreen,3,364.6,0.1,984.42
+ORD00610,2025-04-26,West,Online,Home,Bedsheet,2,925.02,0.1,1665.04
+ORD00611,2025-01-26,East,Online,Electronics,Keyboard,2,1210.19,0.05,2299.36
+ORD00612,2025-03-13,West,Online,Home,Water Bottle,3,273.67,0.0,821.01
+ORD00613,2025-01-20,West,Online,Home,Bedsheet,3,916.55,0.05,2612.17
+ORD00614,2025-03-22,East,Store,Electronics,Mouse,2,495.68,0.2,793.09
+ORD00615,2025-03-30,West,Online,Home,Storage Box,1,336.69,0.0,336.69
+ORD00616,2025-03-07,East,Online,Home,Water Bottle,1,311.92,0.05,296.32
+ORD00617,2025-05-30,South,Online,Home,Storage Box,1,348.67,0.0,348.67
+ORD00618,2025-12-06,North,Online,Electronics,Headphones,1,816.83,0.1,735.15
+ORD00619,2025-12-24,West,Store,Home,Bedsheet,1,1043.21,0.0,1043.21
+ORD00620,2025-12-12,North,Store,Fashion,T-Shirt,2,514.17,0.1,925.51
+ORD00621,2025-10-24,North,Online,Home,Water Bottle,2,307.39,0.05,584.04
+ORD00622,2025-05-19,South,Online,Beauty,Face Wash,3,211.8,0.05,603.63
+ORD00623,2025-05-05,North,Store,Beauty,Sunscreen,2,379.83,0.0,759.66
+ORD00624,2025-09-02,East,Store,Beauty,Moisturizer,1,352.29,0.05,334.68
+ORD00625,2025-06-27,South,Online,Electronics,Keyboard,4,1271.75,0.15,4323.95
+ORD00626,2025-02-13,South,Store,Fashion,Sneakers,1,1903.03,0.0,1903.03
+ORD00627,2025-12-31,West,Online,Electronics,Power Bank,2,822.51,0.05,1562.77
+ORD00628,2025-07-29,North,Online,Fashion,T-Shirt,2,464.69,0.05,882.91
+ORD00629,2025-04-19,South,Online,Fashion,T-Shirt,2,503.01,0.15,855.12
+ORD00630,2025-02-06,West,Online,Electronics,Mouse,2,525.43,0.15,893.23
+ORD00631,2025-07-07,West,Store,Home,Water Bottle,3,306.28,0.1,826.96
+ORD00632,2025-04-22,South,Store,Fashion,Sneakers,2,1945.59,0.0,3891.18
+ORD00633,2025-11-22,North,Store,Beauty,Moisturizer,3,336.55,0.15,858.2
+ORD00634,2025-08-04,North,Store,Electronics,Power Bank,4,857.36,0.0,3429.44
+ORD00635,2025-08-12,North,Online,Fashion,Backpack,4,878.37,0.2,2810.78
+ORD00636,2025-11-28,North,Online,Fashion,T-Shirt,3,522.07,0.1,1409.59
+ORD00637,2025-10-04,South,Online,Home,Desk Lamp,1,799.49,0.15,679.57
+ORD00638,2025-01-13,West,Online,Home,Storage Box,4,340.83,0.05,1295.15
+ORD00639,2025-06-29,North,Online,Fashion,Sneakers,2,1768.66,0.0,3537.32
+ORD00640,2025-01-03,North,Online,Fashion,Backpack,1,972.3,0.0,972.3
+ORD00641,2025-03-01,West,Online,Home,Storage Box,2,374.13,0.05,710.85
+ORD00642,2025-07-15,South,Store,Home,Storage Box,2,346.18,0.2,553.89
+ORD00643,2025-07-23,South,Store,Electronics,Mouse,4,504.54,0.1,1816.34
+ORD00644,2025-02-16,East,Store,Fashion,Sneakers,4,1870.75,0.05,7108.85
+ORD00645,2025-03-28,South,Online,Electronics,Power Bank,1,730.22,0.05,693.71
+ORD00646,2025-04-13,East,Online,Beauty,Face Wash,4,199.76,0.0,799.04
+ORD00647,2025-02-03,South,Store,Electronics,Mouse,1,529.56,0.0,529.56
+ORD00648,2025-01-23,South,Online,Electronics,Mouse,3,493.89,0.0,1481.67
+ORD00649,2025-01-31,West,Store,Home,Desk Lamp,1,809.79,0.0,809.79
+ORD00650,2025-03-08,West,Online,Fashion,Backpack,2,811.63,0.0,1623.26
+ORD00651,2025-05-30,East,Online,Beauty,Shampoo,3,232.89,0.1,628.8
+ORD00652,2025-10-10,North,Store,Fashion,Jeans,2,1095.21,0.0,2190.42
+ORD00653,2025-02-19,North,Store,Home,Storage Box,3,368.75,0.15,940.31
+ORD00654,2025-11-08,South,Online,Electronics,Keyboard,2,1174.5,0.0,2349.0
+ORD00655,2025-09-04,West,Online,Electronics,Headphones,1,904.53,0.15,768.85
+ORD00656,2025-04-12,West,Store,Beauty,Face Wash,4,217.27,0.15,738.72
+ORD00657,2025-07-22,South,Store,Fashion,Backpack,3,885.14,0.15,2257.11
+ORD00658,2025-10-22,West,Online,Home,Bedsheet,1,1071.42,0.0,1071.42
+ORD00659,2025-12-23,South,Online,Beauty,Sunscreen,2,414.96,0.0,829.92
+ORD00660,2025-02-27,East,Store,Beauty,Moisturizer,4,377.6,0.0,1510.4
+ORD00661,2025-07-09,North,Online,Electronics,Keyboard,1,1188.56,0.1,1069.7
+ORD00662,2025-07-14,South,Store,Fashion,Sneakers,4,1866.66,0.05,7093.31
+ORD00663,2025-03-07,East,Store,Home,Storage Box,1,322.87,0.1,290.58
+ORD00664,2025-10-19,West,Store,Home,Desk Lamp,4,760.42,0.15,2585.43
+ORD00665,2025-08-04,North,Store,Beauty,Sunscreen,4,427.22,0.05,1623.44
+ORD00666,2025-03-15,South,Store,Electronics,Power Bank,4,807.14,0.0,3228.56
+ORD00667,2025-11-16,East,Online,Beauty,Sunscreen,1,434.09,0.0,434.09
+ORD00668,2025-01-10,West,Online,Electronics,Keyboard,4,1301.93,0.15,4426.56
+ORD00669,2025-12-29,East,Online,Fashion,T-Shirt,1,521.98,0.15,443.68
+ORD00670,2025-03-08,West,Store,Beauty,Sunscreen,3,364.55,0.1,984.29
+ORD00671,2025-08-17,West,Online,Fashion,Sneakers,4,1732.04,0.05,6581.75
+ORD00672,2025-12-24,North,Store,Fashion,Backpack,4,943.0,0.0,3772.0
+ORD00673,2025-05-29,West,Store,Electronics,Mouse,2,477.44,0.0,954.88
+ORD00674,2025-09-22,West,Online,Electronics,Mouse,2,468.59,0.15,796.6
+ORD00675,2025-07-06,West,Online,Home,Desk Lamp,1,794.46,0.15,675.29
+ORD00676,2025-08-01,North,Store,Fashion,Sneakers,1,1691.43,0.1,1522.29
+ORD00677,2025-05-02,South,Store,Home,Storage Box,2,326.69,0.1,588.04
+ORD00678,2025-01-08,South,Store,Fashion,T-Shirt,3,476.36,0.05,1357.63
+ORD00679,2025-08-25,South,Online,Home,Desk Lamp,4,745.22,0.05,2831.84
+ORD00680,2025-10-10,West,Online,Electronics,Headphones,4,905.24,0.0,3620.96
+ORD00681,2025-05-10,North,Online,Home,Storage Box,1,356.93,0.0,356.93
+ORD00682,2025-03-28,East,Store,Electronics,Mouse,1,452.08,0.0,452.08
+ORD00683,2025-05-21,West,Online,Home,Storage Box,3,353.7,0.15,901.94
+ORD00684,2025-04-25,West,Online,Electronics,Headphones,2,966.95,0.15,1643.82
+ORD00685,2025-02-17,East,Store,Home,Desk Lamp,2,807.74,0.0,1615.48
+ORD00686,2025-07-12,South,Online,Fashion,Sneakers,2,1739.37,0.0,3478.74
+ORD00687,2025-03-18,West,Online,Beauty,Shampoo,2,244.75,0.0,489.5
+ORD00688,2025-08-29,East,Online,Electronics,Power Bank,2,877.6,0.0,1755.2
+ORD00689,2025-05-15,West,Store,Fashion,T-Shirt,1,498.57,0.1,448.71
+ORD00690,2025-06-17,West,Store,Beauty,Shampoo,2,255.77,0.1,460.39
+ORD00691,2025-10-07,North,Store,Electronics,Keyboard,4,1198.22,0.0,4792.88
+ORD00692,2025-02-09,North,Online,Beauty,Shampoo,3,237.62,0.05,677.22
+ORD00693,2025-10-09,North,Online,Beauty,Face Wash,4,179.85,0.05,683.43
+ORD00694,2025-05-31,West,Store,Home,Storage Box,4,327.2,0.1,1177.92
+ORD00695,2025-03-25,North,Online,Home,Bedsheet,4,923.48,0.0,3693.92
+ORD00696,2025-03-31,South,Store,Fashion,Jeans,4,1099.43,0.05,4177.83
+ORD00697,2025-11-03,North,Store,Fashion,T-Shirt,3,521.37,0.1,1407.7
+ORD00698,2025-08-27,West,Store,Home,Water Bottle,3,297.89,0.05,848.99
+ORD00699,2025-03-10,East,Online,Beauty,Shampoo,1,242.33,0.0,242.33
+ORD00700,2025-04-11,South,Online,Home,Water Bottle,3,327.7,0.0,983.1
+ORD00701,2025-05-06,South,Store,Electronics,Keyboard,3,1169.52,0.1,3157.7
+ORD00702,2025-01-09,West,Online,Fashion,Jeans,2,1247.86,0.2,1996.58
+ORD00703,2025-03-19,North,Online,Beauty,Face Wash,1,205.39,0.1,184.85
+ORD00704,2025-11-16,East,Online,Home,Water Bottle,1,278.83,0.05,264.89
+ORD00705,2025-09-06,South,Store,Beauty,Sunscreen,1,398.14,0.0,398.14
+ORD00706,2025-09-03,East,Store,Beauty,Shampoo,3,262.4,0.05,747.84
+ORD00707,2025-01-13,West,Store,Beauty,Sunscreen,1,398.74,0.1,358.87
+ORD00708,2025-03-08,South,Store,Home,Water Bottle,1,288.92,0.05,274.47
+ORD00709,2025-12-09,West,Online,Beauty,Moisturizer,3,362.95,0.0,1088.85
+ORD00710,2025-11-12,North,Online,Beauty,Sunscreen,1,383.33,0.1,345.0
+ORD00711,2025-08-23,West,Store,Electronics,Mouse,1,503.92,0.05,478.72
+ORD00712,2025-11-25,East,Online,Fashion,Backpack,4,828.75,0.1,2983.5
+ORD00713,2025-08-16,West,Store,Electronics,Headphones,2,858.17,0.05,1630.52
+ORD00714,2025-05-05,West,Online,Electronics,Keyboard,4,1348.3,0.0,5393.2
+ORD00715,2025-07-28,East,Online,Electronics,Headphones,2,816.1,0.0,1632.2
+ORD00716,2025-06-19,West,Online,Home,Bedsheet,4,1067.81,0.15,3630.55
+ORD00717,2025-12-29,West,Store,Home,Bedsheet,4,1075.34,0.0,4301.36
+ORD00718,2025-06-15,North,Store,Beauty,Shampoo,2,228.24,0.1,410.83
+ORD00719,2025-06-13,West,Online,Home,Desk Lamp,4,762.84,0.0,3051.36
+ORD00720,2025-02-21,West,Store,Fashion,Jeans,3,1105.81,0.0,3317.43
+ORD00721,2025-10-10,North,Online,Beauty,Sunscreen,1,419.75,0.1,377.78
+ORD00722,2025-11-09,West,Store,Home,Bedsheet,2,1044.67,0.05,1984.87
+ORD00723,2025-03-03,North,Store,Beauty,Moisturizer,2,360.77,0.05,685.46
+ORD00724,2025-06-12,West,Online,Beauty,Moisturizer,4,337.99,0.05,1284.36
+ORD00725,2025-06-21,West,Store,Electronics,Mouse,2,465.8,0.0,931.6
+ORD00726,2025-07-26,South,Online,Beauty,Sunscreen,2,374.56,0.0,749.12
+ORD00727,2025-12-19,West,Online,Electronics,Keyboard,2,1310.19,0.0,2620.38
+ORD00728,2025-04-05,West,Store,Beauty,Shampoo,2,254.24,0.05,483.06
+ORD00729,2025-10-03,West,Online,Home,Storage Box,1,377.57,0.1,339.81
+ORD00730,2025-03-18,West,Online,Fashion,Backpack,3,849.67,0.1,2294.11
+ORD00731,2025-12-02,West,Online,Electronics,Mouse,2,510.69,0.15,868.17
+ORD00732,2025-06-26,North,Store,Home,Water Bottle,1,324.36,0.05,308.14
+ORD00733,2025-06-25,North,Online,Electronics,Power Bank,4,799.27,0.05,3037.23
+ORD00734,2025-08-29,South,Store,Electronics,Power Bank,3,810.13,0.0,2430.39
+ORD00735,2025-10-15,North,Online,Home,Storage Box,1,345.27,0.0,345.27
+ORD00736,2025-08-28,East,Store,Electronics,Headphones,4,864.59,0.2,2766.69
+ORD00737,2025-05-08,South,Online,Beauty,Sunscreen,4,384.55,0.1,1384.38
+ORD00738,2025-04-11,West,Online,Electronics,Headphones,4,980.88,0.0,3923.52
+ORD00739,2025-02-27,West,Online,Home,Storage Box,4,367.01,0.05,1394.64
+ORD00740,2025-09-24,North,Online,Beauty,Face Wash,4,195.36,0.1,703.3
+ORD00741,2025-08-29,West,Online,Home,Water Bottle,3,299.46,0.15,763.62
+ORD00742,2025-07-17,West,Store,Home,Desk Lamp,4,807.37,0.1,2906.53
+ORD00743,2025-12-22,South,Store,Fashion,Sneakers,2,1763.8,0.0,3527.6
+ORD00744,2025-04-20,West,Store,Fashion,Jeans,1,1242.71,0.1,1118.44
+ORD00745,2025-01-06,North,Online,Electronics,Keyboard,1,1201.05,0.0,1201.05
+ORD00746,2025-05-25,South,Online,Home,Bedsheet,2,959.33,0.0,1918.66
+ORD00747,2025-04-27,West,Store,Fashion,T-Shirt,1,522.09,0.15,443.78
+ORD00748,2025-08-19,North,Store,Home,Water Bottle,3,270.49,0.0,811.47
+ORD00749,2025-08-07,West,Online,Electronics,Power Bank,4,824.92,0.0,3299.68
+ORD00750,2025-06-08,South,Online,Fashion,Jeans,2,1137.74,0.1,2047.93
+ORD00751,2025-11-21,West,Store,Fashion,Sneakers,1,1863.92,0.05,1770.72
+ORD00752,2025-05-05,West,Store,Fashion,Jeans,2,1285.29,0.15,2184.99
+ORD00753,2025-06-22,West,Store,Home,Storage Box,4,329.81,0.0,1319.24
+ORD00754,2025-03-22,South,Online,Home,Desk Lamp,1,800.02,0.15,680.02
+ORD00755,2025-12-28,East,Online,Electronics,Power Bank,1,859.47,0.1,773.52
+ORD00756,2025-03-21,North,Store,Fashion,Backpack,2,830.78,0.05,1578.48
+ORD00757,2025-08-03,North,Online,Home,Water Bottle,4,313.88,0.1,1129.97
+ORD00758,2025-04-11,North,Online,Electronics,Power Bank,3,859.69,0.05,2450.12
+ORD00759,2025-11-12,South,Online,Home,Desk Lamp,3,764.91,0.1,2065.26
+ORD00760,2025-02-26,South,Online,Fashion,Backpack,3,874.51,0.1,2361.18
+ORD00761,2025-12-07,South,Store,Beauty,Moisturizer,1,355.65,0.2,284.52
+ORD00762,2025-08-28,South,Online,Fashion,Backpack,4,933.37,0.0,3733.48
+ORD00763,2025-07-10,North,Store,Beauty,Shampoo,1,235.89,0.15,200.51
+ORD00764,2025-02-28,West,Online,Electronics,Headphones,3,896.55,0.0,2689.65
+ORD00765,2025-07-29,West,Online,Home,Water Bottle,2,270.96,0.1,487.73
+ORD00766,2025-08-01,West,Store,Beauty,Shampoo,4,244.62,0.05,929.56
+ORD00767,2025-10-19,West,Online,Beauty,Face Wash,4,188.01,0.0,752.04
+ORD00768,2025-03-11,West,Store,Fashion,T-Shirt,3,540.86,0.0,1622.58
+ORD00769,2025-12-01,North,Online,Fashion,Jeans,2,1221.9,0.0,2443.8
+ORD00770,2025-03-21,West,Online,Fashion,T-Shirt,2,515.26,0.1,927.47
+ORD00771,2025-10-25,West,Online,Home,Storage Box,4,359.52,0.1,1294.27
+ORD00772,2025-09-23,North,Online,Electronics,Keyboard,4,1220.27,0.0,4881.08
+ORD00773,2025-07-15,South,Store,Fashion,Sneakers,2,1949.93,0.15,3314.88
+ORD00774,2025-06-08,West,Online,Fashion,Sneakers,4,1734.99,0.1,6245.96
+ORD00775,2025-03-28,East,Online,Beauty,Face Wash,1,199.99,0.1,179.99
+ORD00776,2025-10-06,West,Online,Beauty,Face Wash,4,188.68,0.0,754.72
+ORD00777,2025-12-19,East,Online,Electronics,Headphones,4,850.39,0.15,2891.33
+ORD00778,2025-07-23,West,Online,Home,Water Bottle,2,276.29,0.15,469.69
+ORD00779,2025-09-22,West,Online,Home,Bedsheet,3,910.19,0.0,2730.57
+ORD00780,2025-07-07,West,Online,Beauty,Face Wash,2,203.92,0.05,387.45
+ORD00781,2025-08-07,West,Online,Electronics,Keyboard,2,1286.72,0.05,2444.77
+ORD00782,2025-05-08,South,Online,Electronics,Power Bank,1,833.73,0.0,833.73
+ORD00783,2025-12-27,East,Online,Electronics,Power Bank,4,785.19,0.1,2826.68
+ORD00784,2025-10-04,East,Online,Home,Desk Lamp,1,774.02,0.05,735.32
+ORD00785,2025-03-26,West,Online,Fashion,Sneakers,3,1916.99,0.15,4888.32
+ORD00786,2025-10-29,West,Online,Fashion,Backpack,3,890.11,0.0,2670.33
+ORD00787,2025-05-05,West,Store,Beauty,Moisturizer,1,356.83,0.1,321.15
+ORD00788,2025-10-07,South,Online,Fashion,Sneakers,4,1638.45,0.05,6226.11
+ORD00789,2025-08-24,West,Store,Home,Desk Lamp,3,807.4,0.0,2422.2
+ORD00790,2025-04-20,North,Store,Beauty,Moisturizer,1,326.33,0.0,326.33
+ORD00791,2025-05-05,South,Online,Home,Storage Box,1,316.88,0.0,316.88
+ORD00792,2025-12-06,East,Online,Home,Bedsheet,3,965.27,0.15,2461.44
+ORD00793,2025-12-25,West,Online,Beauty,Sunscreen,2,411.64,0.0,823.28
+ORD00794,2025-04-29,West,Store,Electronics,Keyboard,2,1322.26,0.05,2512.29
+ORD00795,2025-04-23,North,Store,Beauty,Shampoo,1,244.77,0.1,220.29
+ORD00796,2025-05-02,East,Online,Electronics,Mouse,4,520.6,0.1,1874.16
+ORD00797,2025-01-07,North,Store,Electronics,Power Bank,1,749.8,0.0,749.8
+ORD00798,2025-01-02,East,Online,Home,Storage Box,3,361.14,0.0,1083.42
+ORD00799,2025-03-17,West,Store,Home,Desk Lamp,4,810.58,0.1,2918.09
+ORD00800,2025-12-22,South,Online,Beauty,Shampoo,1,246.16,0.0,246.16
+ORD00801,2025-05-16,West,Online,Electronics,Mouse,1,466.09,0.05,442.79
+ORD00802,2025-01-27,West,Store,Beauty,Face Wash,1,182.01,0.05,172.91
+ORD00803,2025-08-11,West,Online,Beauty,Moisturizer,2,345.42,0.05,656.3
+ORD00804,2025-07-24,North,Online,Electronics,Headphones,2,826.86,0.0,1653.72
+ORD00805,2025-12-22,East,Online,Electronics,Headphones,1,843.8,0.0,843.8
+ORD00806,2025-09-18,West,Online,Home,Bedsheet,4,1024.36,0.0,4097.44
+ORD00807,2025-11-26,North,Store,Fashion,Jeans,1,1149.43,0.0,1149.43
+ORD00808,2025-03-15,North,Online,Home,Desk Lamp,2,735.55,0.15,1250.44
+ORD00809,2025-12-30,North,Online,Electronics,Headphones,4,944.26,0.15,3210.48
+ORD00810,2025-08-26,East,Online,Electronics,Mouse,4,507.49,0.0,2029.96
+ORD00811,2025-02-21,East,Store,Electronics,Mouse,2,535.91,0.15,911.05
+ORD00812,2025-11-10,South,Store,Beauty,Moisturizer,4,340.75,0.1,1226.7
+ORD00813,2025-12-20,North,Online,Electronics,Mouse,3,544.67,0.0,1634.01
+ORD00814,2025-10-14,South,Online,Electronics,Power Bank,1,807.76,0.0,807.76
+ORD00815,2025-12-27,East,Online,Home,Storage Box,4,360.74,0.1,1298.66
+ORD00816,2025-02-03,South,Online,Electronics,Mouse,4,504.39,0.1,1815.8
+ORD00817,2025-12-18,West,Online,Electronics,Keyboard,3,1428.56,0.0,4285.68
+ORD00818,2025-05-07,North,Online,Electronics,Headphones,4,923.85,0.0,3695.4
+ORD00819,2025-10-17,East,Online,Beauty,Face Wash,2,192.16,0.0,384.32
+ORD00820,2025-02-23,North,Online,Electronics,Mouse,3,509.21,0.15,1298.49
+ORD00821,2025-05-28,South,Store,Fashion,Jeans,3,1138.27,0.0,3414.81
+ORD00822,2025-10-30,West,Store,Fashion,Jeans,2,1145.56,0.0,2291.12
+ORD00823,2025-10-02,South,Online,Fashion,Sneakers,2,1644.08,0.1,2959.34
+ORD00824,2025-10-02,East,Store,Beauty,Shampoo,2,256.86,0.1,462.35
+ORD00825,2025-06-01,West,Online,Fashion,Jeans,2,1166.32,0.15,1982.74
+ORD00826,2025-11-19,South,Store,Beauty,Shampoo,2,271.5,0.05,515.85
+ORD00827,2025-08-04,South,Store,Home,Storage Box,1,383.69,0.0,383.69
+ORD00828,2025-09-21,West,Store,Electronics,Mouse,3,470.7,0.15,1200.28
+ORD00829,2025-08-30,West,Online,Fashion,Sneakers,1,1704.73,0.1,1534.26
+ORD00830,2025-07-25,North,Online,Beauty,Face Wash,1,194.53,0.2,155.62
+ORD00831,2025-02-05,South,Online,Home,Desk Lamp,2,771.15,0.1,1388.07
+ORD00832,2025-02-23,North,Online,Home,Water Bottle,3,302.15,0.1,815.8
+ORD00833,2025-09-08,West,Store,Electronics,Mouse,4,475.81,0.1,1712.92
+ORD00834,2025-01-12,North,Online,Home,Desk Lamp,2,872.5,0.0,1745.0
+ORD00835,2025-02-18,East,Store,Home,Bedsheet,4,900.32,0.15,3061.09
+ORD00836,2025-08-08,South,Online,Beauty,Shampoo,1,241.89,0.05,229.8
+ORD00837,2025-01-17,West,Online,Fashion,Jeans,1,1278.13,0.0,1278.13
+ORD00838,2025-10-26,West,Store,Beauty,Sunscreen,1,418.05,0.2,334.44
+ORD00839,2025-01-15,South,Online,Home,Storage Box,3,345.2,0.0,1035.6
+ORD00840,2025-07-13,West,Online,Beauty,Shampoo,3,232.98,0.1,629.05
+ORD00841,2025-04-18,South,Store,Fashion,Backpack,1,828.2,0.1,745.38
+ORD00842,2025-07-09,West,Store,Electronics,Headphones,4,826.47,0.1,2975.29
+ORD00843,2025-02-05,South,Store,Electronics,Power Bank,3,739.6,0.0,2218.8
+ORD00844,2025-01-01,East,Store,Electronics,Keyboard,1,1260.13,0.05,1197.12
+ORD00845,2025-07-02,South,Online,Beauty,Sunscreen,1,391.99,0.1,352.79
+ORD00846,2025-11-11,West,Online,Home,Desk Lamp,2,759.13,0.2,1214.61
+ORD00847,2025-06-20,East,Online,Electronics,Power Bank,1,800.09,0.0,800.09
+ORD00848,2025-05-27,West,Online,Electronics,Mouse,2,527.54,0.1,949.57
+ORD00849,2025-08-15,West,Online,Home,Storage Box,2,321.79,0.2,514.86
+ORD00850,2025-06-11,South,Online,Fashion,T-Shirt,3,474.01,0.05,1350.93
+ORD00851,2025-11-19,North,Store,Beauty,Sunscreen,2,374.91,0.2,599.86
+ORD00852,2025-05-07,West,Store,Home,Bedsheet,4,1066.85,0.1,3840.66
+ORD00853,2025-01-06,South,Online,Home,Storage Box,1,381.23,0.05,362.17
+ORD00854,2025-12-21,North,Online,Electronics,Mouse,1,511.14,0.1,460.03
+ORD00855,2025-04-14,West,Online,Electronics,Keyboard,2,1214.85,0.1,2186.73
+ORD00856,2025-02-24,West,Online,Fashion,Sneakers,2,1953.51,0.05,3711.67
+ORD00857,2025-09-26,East,Online,Beauty,Sunscreen,1,411.95,0.0,411.95
+ORD00858,2025-07-02,West,Store,Electronics,Headphones,3,964.22,0.0,2892.66
+ORD00859,2025-07-18,West,Store,Fashion,T-Shirt,4,524.16,0.1,1886.98
+ORD00860,2025-12-13,North,Store,Fashion,Jeans,2,1215.46,0.0,2430.92
+ORD00861,2025-11-30,South,Store,Home,Storage Box,4,354.91,0.0,1419.64
+ORD00862,2025-07-29,West,Store,Home,Storage Box,1,347.25,0.05,329.89
+ORD00863,2025-06-23,North,Store,Beauty,Shampoo,3,251.82,0.0,755.46
+ORD00864,2025-09-17,South,Online,Electronics,Mouse,2,477.73,0.1,859.91
+ORD00865,2025-08-19,West,Store,Home,Water Bottle,4,305.31,0.0,1221.24
+ORD00866,2025-01-04,South,Online,Fashion,Jeans,4,1224.83,0.1,4409.39
+ORD00867,2025-02-24,West,Store,Home,Water Bottle,2,279.85,0.05,531.72
+ORD00868,2025-09-17,North,Store,Electronics,Headphones,1,817.75,0.1,735.98
+ORD00869,2025-10-08,West,Online,Fashion,T-Shirt,2,511.25,0.0,1022.5
+ORD00870,2025-11-19,North,Online,Electronics,Mouse,4,493.5,0.1,1776.6
+ORD00871,2025-10-13,North,Online,Electronics,Mouse,4,528.89,0.0,2115.56
+ORD00872,2025-02-17,West,Store,Home,Storage Box,1,328.75,0.1,295.88
+ORD00873,2025-09-07,North,Online,Fashion,Backpack,4,919.71,0.15,3127.01
+ORD00874,2025-03-02,North,Store,Beauty,Moisturizer,3,354.45,0.1,957.02
+ORD00875,2025-10-31,West,Online,Home,Bedsheet,1,1015.79,0.05,965.0
+ORD00876,2025-11-22,North,Store,Fashion,T-Shirt,1,503.55,0.0,503.55
+ORD00877,2025-09-01,West,Store,Fashion,T-Shirt,2,461.46,0.15,784.48
+ORD00878,2025-01-24,North,Store,Electronics,Power Bank,4,840.32,0.05,3193.22
+ORD00879,2025-11-21,East,Store,Beauty,Sunscreen,1,408.26,0.1,367.43
+ORD00880,2025-03-14,West,Online,Electronics,Mouse,2,531.56,0.2,850.5
+ORD00881,2025-12-30,East,Store,Fashion,Jeans,1,1095.54,0.15,931.21
+ORD00882,2025-11-27,East,Store,Home,Bedsheet,2,958.78,0.0,1917.56
+ORD00883,2025-12-18,East,Online,Beauty,Sunscreen,1,435.09,0.1,391.58
+ORD00884,2025-08-22,South,Online,Fashion,Backpack,1,950.74,0.15,808.13
+ORD00885,2025-03-26,North,Store,Electronics,Power Bank,4,873.89,0.2,2796.45
+ORD00886,2025-02-01,North,Online,Fashion,T-Shirt,1,509.93,0.0,509.93
+ORD00887,2025-05-06,North,Online,Electronics,Mouse,1,540.01,0.1,486.01
+ORD00888,2025-08-13,South,Store,Home,Bedsheet,4,969.34,0.1,3489.62
+ORD00889,2025-09-10,North,Store,Electronics,Power Bank,3,754.81,0.0,2264.43
+ORD00890,2025-12-30,East,Online,Electronics,Mouse,2,548.34,0.05,1041.85
+ORD00891,2025-12-31,South,Store,Fashion,Sneakers,4,1912.22,0.15,6501.55
+ORD00892,2025-02-11,North,Store,Electronics,Keyboard,1,1369.65,0.1,1232.69
+ORD00893,2025-09-08,South,Online,Fashion,Backpack,2,883.52,0.1,1590.34
+ORD00894,2025-09-15,South,Online,Fashion,Sneakers,4,1917.86,0.0,7671.44
+ORD00895,2025-08-09,West,Online,Electronics,Mouse,3,520.61,0.05,1483.74
+ORD00896,2025-05-30,South,Online,Home,Bedsheet,2,1038.15,0.15,1764.86
+ORD00897,2025-05-06,South,Store,Home,Desk Lamp,1,828.84,0.0,828.84
+ORD00898,2025-05-02,West,Store,Electronics,Mouse,4,514.31,0.05,1954.38
+ORD00899,2025-12-09,West,Online,Home,Bedsheet,2,938.75,0.05,1783.62
+ORD00900,2025-11-21,West,Store,Home,Desk Lamp,1,869.53,0.0,869.53
+ORD00901,2025-06-05,East,Store,Beauty,Sunscreen,4,360.99,0.0,1443.96
+ORD00902,2025-07-22,West,Store,Home,Water Bottle,2,284.2,0.1,511.56
+ORD00903,2025-06-21,West,Online,Fashion,Sneakers,3,1738.6,0.15,4433.43
+ORD00904,2025-04-16,West,Online,Fashion,Backpack,3,830.57,0.0,2491.71
+ORD00905,2025-03-16,West,Store,Fashion,Jeans,1,1249.96,0.0,1249.96
+ORD00906,2025-06-29,West,Store,Beauty,Moisturizer,2,317.03,0.0,634.06
+ORD00907,2025-07-15,West,Store,Electronics,Headphones,4,914.91,0.05,3476.66
+ORD00908,2025-11-03,East,Online,Electronics,Power Bank,1,803.66,0.0,803.66
+ORD00909,2025-07-23,South,Online,Electronics,Power Bank,4,793.39,0.15,2697.53
+ORD00910,2025-12-17,West,Online,Electronics,Mouse,3,459.56,0.05,1309.75
+ORD00911,2025-03-30,North,Online,Fashion,Backpack,4,948.84,0.15,3226.06
+ORD00912,2025-04-21,South,Store,Fashion,Jeans,4,1213.75,0.0,4855.0
+ORD00913,2025-11-08,West,Online,Beauty,Face Wash,1,218.6,0.0,218.6
+ORD00914,2025-03-29,East,Store,Fashion,Jeans,1,1173.53,0.1,1056.18
+ORD00915,2025-06-22,West,Store,Fashion,Sneakers,1,1912.74,0.0,1912.74
+ORD00916,2025-08-26,North,Online,Home,Desk Lamp,4,774.56,0.05,2943.33
+ORD00917,2025-06-03,West,Online,Home,Water Bottle,3,301.75,0.0,905.25
+ORD00918,2025-07-01,West,Store,Electronics,Mouse,4,480.08,0.1,1728.29
+ORD00919,2025-05-22,North,Store,Electronics,Keyboard,3,1376.74,0.05,3923.71
+ORD00920,2025-03-22,West,Store,Beauty,Face Wash,3,209.18,0.0,627.54
+ORD00921,2025-08-16,North,Online,Home,Water Bottle,3,318.58,0.0,955.74
+ORD00922,2025-12-13,South,Store,Home,Storage Box,3,347.83,0.0,1043.49
+ORD00923,2025-12-08,East,Store,Beauty,Sunscreen,3,389.13,0.1,1050.65
+ORD00924,2025-02-13,West,Online,Home,Bedsheet,1,1012.82,0.0,1012.82
+ORD00925,2025-05-22,South,Online,Fashion,Sneakers,4,1900.76,0.15,6462.58
+ORD00926,2025-02-13,East,Store,Fashion,Sneakers,3,1640.21,0.0,4920.63
+ORD00927,2025-08-23,East,Store,Beauty,Moisturizer,4,376.45,0.0,1505.8
+ORD00928,2025-02-12,North,Online,Electronics,Power Bank,3,866.72,0.0,2600.16
+ORD00929,2025-06-18,West,Online,Electronics,Keyboard,1,1427.36,0.15,1213.26
+ORD00930,2025-06-15,East,Online,Home,Bedsheet,2,900.22,0.1,1620.4
+ORD00931,2025-06-08,North,Online,Home,Bedsheet,2,918.3,0.0,1836.6
+ORD00932,2025-03-24,West,Online,Beauty,Shampoo,4,225.48,0.0,901.92
+ORD00933,2025-04-13,North,Online,Beauty,Face Wash,4,204.38,0.05,776.64
+ORD00934,2025-06-27,West,Store,Beauty,Face Wash,2,188.1,0.0,376.2
+ORD00935,2025-02-14,South,Online,Electronics,Keyboard,1,1216.64,0.15,1034.14
+ORD00936,2025-11-09,South,Online,Electronics,Mouse,1,468.25,0.0,468.25
+ORD00937,2025-11-07,South,Online,Electronics,Mouse,4,498.16,0.0,1992.64
+ORD00938,2025-08-13,North,Online,Electronics,Keyboard,1,1326.79,0.2,1061.43
+ORD00939,2025-09-30,East,Store,Home,Water Bottle,3,277.45,0.1,749.11
+ORD00940,2025-12-19,North,Store,Home,Water Bottle,4,327.69,0.0,1310.76
+ORD00941,2025-07-23,South,Online,Electronics,Mouse,2,475.16,0.2,760.26
+ORD00942,2025-11-12,North,Store,Electronics,Keyboard,3,1169.21,0.0,3507.63
+ORD00943,2025-12-21,North,Online,Home,Bedsheet,1,962.6,0.0,962.6
+ORD00944,2025-08-23,West,Online,Electronics,Headphones,2,939.48,0.0,1878.96
+ORD00945,2025-09-10,West,Online,Beauty,Shampoo,1,233.22,0.05,221.56
+ORD00946,2025-08-12,West,Store,Fashion,T-Shirt,2,513.99,0.1,925.18
+ORD00947,2025-12-08,North,Online,Fashion,Sneakers,4,1878.5,0.05,7138.3
+ORD00948,2025-01-16,South,Online,Home,Desk Lamp,3,719.73,0.15,1835.31
+ORD00949,2025-08-22,North,Online,Home,Water Bottle,3,322.42,0.1,870.53
+ORD00950,2025-12-25,North,Online,Fashion,Backpack,3,885.47,0.05,2523.59
+ORD00951,2025-12-29,West,Online,Beauty,Shampoo,3,241.99,0.05,689.67
+ORD00952,2025-08-30,South,Online,Beauty,Moisturizer,3,327.95,0.1,885.46
+ORD00953,2025-11-17,North,Online,Fashion,Sneakers,3,1921.26,0.0,5763.78
+ORD00954,2025-10-15,East,Online,Home,Water Bottle,2,277.99,0.05,528.18
+ORD00955,2025-11-04,North,Online,Home,Desk Lamp,3,748.82,0.0,2246.46
+ORD00956,2025-11-05,North,Store,Electronics,Mouse,1,452.33,0.1,407.1
+ORD00957,2025-05-18,North,Online,Electronics,Keyboard,1,1307.67,0.1,1176.9
+ORD00958,2025-07-26,West,Online,Electronics,Headphones,2,835.34,0.05,1587.15
+ORD00959,2025-12-17,South,Online,Home,Water Bottle,2,295.04,0.15,501.57
+ORD00960,2025-01-28,East,Online,Home,Desk Lamp,1,786.34,0.1,707.71
+ORD00961,2025-02-22,West,Store,Fashion,T-Shirt,1,452.81,0.1,407.53
+ORD00962,2025-08-13,West,Online,Beauty,Face Wash,2,194.17,0.15,330.09
+ORD00963,2025-10-29,North,Online,Home,Desk Lamp,4,866.08,0.1,3117.89
+ORD00964,2025-02-20,North,Store,Beauty,Face Wash,2,181.26,0.1,326.27
+ORD00965,2025-10-25,West,Store,Electronics,Headphones,4,815.81,0.0,3263.24
+ORD00966,2025-01-13,South,Store,Electronics,Keyboard,1,1358.01,0.0,1358.01
+ORD00967,2025-06-17,East,Online,Electronics,Keyboard,4,1238.84,0.05,4707.59
+ORD00968,2025-12-20,South,Store,Home,Water Bottle,1,289.1,0.15,245.74
+ORD00969,2025-04-26,South,Online,Beauty,Sunscreen,4,369.61,0.1,1330.6
+ORD00970,2025-03-16,West,Store,Beauty,Sunscreen,4,398.97,0.05,1516.09
+ORD00971,2025-01-13,West,Store,Electronics,Headphones,3,961.68,0.0,2885.04
+ORD00972,2025-02-25,North,Store,Beauty,Shampoo,4,258.55,0.05,982.49
+ORD00973,2025-09-26,West,Store,Home,Storage Box,3,330.22,0.05,941.13
+ORD00974,2025-11-05,West,Online,Electronics,Power Bank,4,811.63,0.05,3084.19
+ORD00975,2025-11-13,North,Online,Beauty,Moisturizer,3,346.87,0.1,936.55
+ORD00976,2025-09-18,East,Online,Electronics,Keyboard,3,1395.91,0.15,3559.57
+ORD00977,2025-07-03,South,Store,Electronics,Power Bank,3,871.66,0.1,2353.48
+ORD00978,2025-10-06,North,Online,Beauty,Moisturizer,1,344.34,0.0,344.34
+ORD00979,2025-02-19,North,Online,Beauty,Face Wash,3,197.89,0.0,593.67
+ORD00980,2025-05-12,North,Store,Beauty,Shampoo,4,245.64,0.0,982.56
+ORD00981,2025-11-04,West,Online,Beauty,Moisturizer,1,382.04,0.1,343.84
+ORD00982,2025-04-17,East,Store,Beauty,Moisturizer,2,346.4,0.1,623.52
+ORD00983,2025-02-22,East,Online,Fashion,Backpack,1,966.86,0.0,966.86
+ORD00984,2025-08-17,South,Store,Electronics,Headphones,3,866.43,0.0,2599.29
+ORD00985,2025-11-17,West,Online,Fashion,Jeans,1,1212.64,0.15,1030.74
+ORD00986,2025-03-13,West,Store,Home,Water Bottle,1,312.41,0.2,249.93
+ORD00987,2025-06-28,North,Online,Electronics,Keyboard,1,1366.17,0.05,1297.86
+ORD00988,2025-03-16,North,Online,Home,Bedsheet,2,1074.53,0.1,1934.15
+ORD00989,2025-04-14,North,Online,Fashion,Jeans,4,1098.32,0.0,4393.28
+ORD00990,2025-05-31,East,Store,Electronics,Headphones,4,888.5,0.0,3554.0
+ORD00991,2025-03-31,North,Store,Home,Water Bottle,3,287.89,0.15,734.12
+ORD00992,2025-10-24,South,Online,Beauty,Shampoo,4,235.34,0.0,941.36
+ORD00993,2025-12-04,West,Store,Fashion,Jeans,4,1149.92,0.0,4599.68
+ORD00994,2025-06-22,South,Online,Fashion,Jeans,3,1252.67,0.05,3570.11
+ORD00995,2025-05-29,West,Store,Fashion,Jeans,3,1143.03,0.1,3086.18
+ORD00996,2025-11-13,East,Online,Beauty,Sunscreen,4,391.14,0.1,1408.1
+ORD00997,2025-06-26,North,Store,Electronics,Headphones,1,951.2,0.05,903.64
+ORD00998,2025-11-14,East,Online,Home,Water Bottle,4,313.05,0.2,1001.76
+ORD00999,2025-08-27,East,Online,Fashion,Jeans,1,1316.77,0.0,1316.77
+ORD01000,2025-01-05,North,Store,Beauty,Shampoo,1,246.11,0.05,233.8
+ORD01001,2025-12-02,West,Store,Beauty,Face Wash,2,202.15,0.15,343.66
+ORD01002,2025-08-03,West,Online,Electronics,Power Bank,3,811.04,0.1,2189.81
+ORD01003,2025-11-27,West,Online,Fashion,T-Shirt,1,495.95,0.1,446.36
+ORD01004,2025-06-13,North,Store,Beauty,Shampoo,1,226.31,0.0,226.31
+ORD01005,2025-04-17,East,Store,Home,Desk Lamp,1,801.06,0.0,801.06
+ORD01006,2025-06-13,South,Online,Electronics,Keyboard,3,1213.69,0.0,3641.07
+ORD01007,2025-09-19,West,Store,Fashion,Jeans,4,1138.25,0.15,3870.05
+ORD01008,2025-07-24,East,Online,Electronics,Mouse,1,521.12,0.0,521.12
+ORD01009,2025-06-09,West,Store,Beauty,Sunscreen,1,371.86,0.05,353.27
+ORD01010,2025-06-15,East,Online,Electronics,Power Bank,1,775.47,0.0,775.47
+ORD01011,2025-10-02,South,Online,Fashion,Backpack,3,899.31,0.1,2428.14
+ORD01012,2025-08-10,North,Store,Fashion,Sneakers,2,1774.94,0.1,3194.89
+ORD01013,2025-08-11,West,Online,Beauty,Face Wash,4,211.77,0.1,762.37
+ORD01014,2025-01-02,North,Online,Electronics,Mouse,3,545.58,0.15,1391.23
+ORD01015,2025-10-09,West,Online,Fashion,Jeans,2,1271.74,0.2,2034.78
+ORD01016,2025-05-24,West,Online,Electronics,Keyboard,1,1173.63,0.0,1173.63
+ORD01017,2025-07-19,West,Store,Fashion,T-Shirt,1,535.53,0.0,535.53
+ORD01018,2025-07-05,West,Online,Electronics,Headphones,2,829.17,0.2,1326.67
+ORD01019,2025-05-04,West,Online,Beauty,Sunscreen,1,380.4,0.15,323.34
+ORD01020,2025-11-29,West,Store,Electronics,Keyboard,1,1335.84,0.1,1202.26
+ORD01021,2025-03-23,West,Online,Fashion,Backpack,1,967.48,0.1,870.73
+ORD01022,2025-10-17,South,Online,Fashion,Sneakers,2,1757.99,0.0,3515.98
+ORD01023,2025-04-20,East,Online,Home,Storage Box,3,321.08,0.0,963.24
+ORD01024,2025-12-28,North,Online,Fashion,T-Shirt,3,515.91,0.05,1470.34
+ORD01025,2025-06-02,East,Online,Fashion,Sneakers,4,1902.64,0.05,7230.03
+ORD01026,2025-04-04,North,Online,Beauty,Moisturizer,4,364.05,0.15,1237.77
+ORD01027,2025-06-25,South,Online,Beauty,Face Wash,2,191.86,0.05,364.53
+ORD01028,2025-11-22,South,Store,Home,Desk Lamp,4,724.86,0.05,2754.47
+ORD01029,2025-01-10,East,Online,Fashion,T-Shirt,4,471.32,0.05,1791.02
+ORD01030,2025-06-14,South,Online,Home,Bedsheet,3,910.85,0.15,2322.67
+ORD01031,2025-07-28,West,Store,Electronics,Mouse,2,461.39,0.1,830.5
+ORD01032,2025-02-14,West,Online,Beauty,Shampoo,1,246.93,0.05,234.58
+ORD01033,2025-11-19,South,Store,Fashion,Jeans,1,1116.2,0.15,948.77
+ORD01034,2025-09-28,North,Online,Beauty,Moisturizer,3,372.77,0.1,1006.48
+ORD01035,2025-01-11,West,Online,Home,Desk Lamp,2,739.76,0.05,1405.54
+ORD01036,2025-07-30,East,Store,Fashion,Jeans,1,1272.42,0.05,1208.8
+ORD01037,2025-03-21,West,Store,Electronics,Mouse,4,450.57,0.1,1622.05
+ORD01038,2025-01-23,West,Store,Home,Bedsheet,2,900.79,0.0,1801.58
+ORD01039,2025-06-09,South,Store,Home,Bedsheet,2,1037.35,0.0,2074.7
+ORD01040,2025-01-30,North,Online,Home,Desk Lamp,4,846.74,0.15,2878.92
+ORD01041,2025-08-29,South,Store,Electronics,Keyboard,3,1405.48,0.1,3794.8
+ORD01042,2025-10-27,South,Online,Home,Desk Lamp,2,781.73,0.0,1563.46
+ORD01043,2025-01-21,North,Store,Beauty,Face Wash,3,194.43,0.05,554.13
+ORD01044,2025-05-21,South,Online,Home,Storage Box,1,357.16,0.0,357.16
+ORD01045,2025-05-08,West,Store,Home,Storage Box,3,367.03,0.15,935.93
+ORD01046,2025-08-19,West,Online,Fashion,Jeans,1,1212.31,0.1,1091.08
+ORD01047,2025-11-05,East,Store,Electronics,Keyboard,2,1341.61,0.05,2549.06
+ORD01048,2025-12-13,West,Online,Home,Desk Lamp,1,786.91,0.1,708.22
+ORD01049,2025-10-09,West,Online,Home,Water Bottle,1,299.11,0.0,299.11
+ORD01050,2025-08-29,West,Online,Beauty,Shampoo,2,270.74,0.05,514.41
+ORD01051,2025-02-03,North,Store,Fashion,Backpack,1,963.95,0.1,867.56
+ORD01052,2025-12-22,West,Store,Electronics,Mouse,4,489.09,0.0,1956.36
+ORD01053,2025-02-04,West,Store,Beauty,Sunscreen,4,415.13,0.2,1328.42
+ORD01054,2025-03-22,East,Store,Electronics,Mouse,3,490.77,0.0,1472.31
+ORD01055,2025-01-10,West,Online,Home,Storage Box,3,342.56,0.0,1027.68
+ORD01056,2025-02-11,West,Online,Electronics,Keyboard,1,1225.59,0.15,1041.75
+ORD01057,2025-06-24,South,Store,Home,Desk Lamp,2,801.81,0.0,1603.62
+ORD01058,2025-06-09,North,Online,Fashion,Backpack,2,872.06,0.0,1744.12
+ORD01059,2025-11-17,North,Store,Home,Storage Box,3,321.69,0.0,965.07
+ORD01060,2025-12-16,South,Store,Beauty,Shampoo,3,245.29,0.0,735.87
+ORD01061,2025-03-23,West,Store,Fashion,Jeans,2,1094.39,0.0,2188.78
+ORD01062,2025-08-08,North,Store,Electronics,Headphones,4,979.46,0.05,3721.95
+ORD01063,2025-10-31,East,Online,Home,Water Bottle,2,317.96,0.1,572.33
+ORD01064,2025-08-09,South,Store,Fashion,Sneakers,1,1858.94,0.1,1673.05
+ORD01065,2025-08-10,South,Online,Home,Water Bottle,3,285.86,0.1,771.82
+ORD01066,2025-05-02,East,Online,Home,Bedsheet,3,932.87,0.0,2798.61
+ORD01067,2025-04-09,South,Store,Beauty,Shampoo,1,260.11,0.1,234.1
+ORD01068,2025-07-25,South,Online,Beauty,Shampoo,4,227.48,0.0,909.92
+ORD01069,2025-11-07,South,Store,Home,Desk Lamp,3,780.24,0.1,2106.65
+ORD01070,2025-08-06,South,Store,Beauty,Shampoo,4,272.26,0.0,1089.04
+ORD01071,2025-03-30,North,Online,Home,Desk Lamp,2,807.0,0.05,1533.3
+ORD01072,2025-05-25,North,Online,Fashion,Sneakers,2,1653.6,0.1,2976.48
+ORD01073,2025-09-14,East,Online,Fashion,Sneakers,3,1897.45,0.05,5407.73
+ORD01074,2025-10-27,South,Store,Electronics,Headphones,3,844.48,0.1,2280.1
+ORD01075,2025-12-26,South,Online,Beauty,Shampoo,2,262.27,0.0,524.54
+ORD01076,2025-01-22,East,Online,Electronics,Mouse,3,461.87,0.0,1385.61
+ORD01077,2025-11-21,South,Store,Fashion,T-Shirt,4,522.45,0.05,1985.31
+ORD01078,2025-08-07,North,Store,Beauty,Sunscreen,3,401.28,0.15,1023.26
+ORD01079,2025-12-02,West,Store,Electronics,Keyboard,1,1306.35,0.0,1306.35
+ORD01080,2025-12-20,West,Online,Electronics,Power Bank,4,780.07,0.0,3120.28
+ORD01081,2025-08-06,North,Store,Beauty,Shampoo,4,240.9,0.05,915.42
+ORD01082,2025-08-12,West,Online,Electronics,Headphones,3,970.86,0.0,2912.58
+ORD01083,2025-10-22,East,Store,Electronics,Mouse,1,511.57,0.0,511.57
+ORD01084,2025-03-14,East,Store,Fashion,Backpack,1,824.44,0.0,824.44
+ORD01085,2025-12-24,West,Online,Home,Desk Lamp,2,800.6,0.0,1601.2
+ORD01086,2025-02-15,West,Store,Home,Bedsheet,1,975.59,0.15,829.25
+ORD01087,2025-02-22,North,Store,Home,Desk Lamp,1,721.07,0.0,721.07
+ORD01088,2025-12-12,South,Online,Fashion,T-Shirt,3,491.72,0.1,1327.64
+ORD01089,2025-10-25,East,Online,Home,Desk Lamp,3,846.41,0.05,2412.27
+ORD01090,2025-10-23,West,Store,Beauty,Face Wash,4,212.49,0.1,764.96
+ORD01091,2025-12-24,North,Online,Fashion,T-Shirt,3,476.2,0.0,1428.6
+ORD01092,2025-10-08,North,Online,Beauty,Moisturizer,2,361.3,0.0,722.6
+ORD01093,2025-10-30,West,Online,Electronics,Power Bank,1,773.35,0.0,773.35
+ORD01094,2025-08-23,West,Store,Electronics,Mouse,4,505.81,0.0,2023.24
+ORD01095,2025-08-06,North,Store,Fashion,Backpack,3,904.64,0.15,2306.83
+ORD01096,2025-08-26,East,Store,Electronics,Power Bank,2,782.89,0.0,1565.78
+ORD01097,2025-11-05,West,Online,Electronics,Power Bank,4,769.78,0.05,2925.16
+ORD01098,2025-02-17,South,Online,Fashion,Sneakers,4,1771.06,0.0,7084.24
+ORD01099,2025-05-03,South,Online,Electronics,Keyboard,3,1209.69,0.05,3447.62
+ORD01100,2025-09-22,South,Store,Beauty,Shampoo,3,241.0,0.1,650.7
+ORD01101,2025-11-28,South,Store,Fashion,T-Shirt,3,548.83,0.1,1481.84
+ORD01102,2025-03-12,North,Online,Beauty,Sunscreen,2,372.3,0.1,670.14
+ORD01103,2025-08-29,North,Online,Fashion,T-Shirt,4,490.76,0.1,1766.74
+ORD01104,2025-07-19,North,Online,Home,Water Bottle,2,313.08,0.1,563.54
+ORD01105,2025-06-12,North,Store,Electronics,Power Bank,4,866.49,0.0,3465.96
+ORD01106,2025-01-25,West,Online,Home,Desk Lamp,1,783.47,0.0,783.47
+ORD01107,2025-01-25,South,Store,Fashion,Jeans,3,1144.05,0.1,3088.94
+ORD01108,2025-11-19,North,Online,Electronics,Keyboard,2,1352.21,0.1,2433.98
+ORD01109,2025-08-12,West,Online,Electronics,Mouse,4,509.63,0.05,1936.59
+ORD01110,2025-07-07,South,Store,Fashion,Backpack,3,950.62,0.1,2566.67
+ORD01111,2025-03-10,West,Online,Electronics,Power Bank,3,833.45,0.0,2500.35
+ORD01112,2025-02-19,West,Online,Home,Water Bottle,4,308.53,0.0,1234.12
+ORD01113,2025-10-08,North,Store,Electronics,Power Bank,4,767.52,0.0,3070.08
+ORD01114,2025-05-14,East,Online,Fashion,T-Shirt,4,511.57,0.05,1943.97
+ORD01115,2025-09-13,East,Online,Electronics,Keyboard,3,1382.15,0.05,3939.13
+ORD01116,2025-08-08,East,Store,Fashion,Sneakers,4,1811.53,0.05,6883.81
+ORD01117,2025-11-24,West,Store,Home,Storage Box,1,345.39,0.15,293.58
+ORD01118,2025-07-19,West,Online,Beauty,Shampoo,4,225.22,0.1,810.79
+ORD01119,2025-08-04,West,Online,Fashion,Jeans,4,1164.9,0.15,3960.66
+ORD01120,2025-10-04,South,Store,Fashion,Sneakers,1,1760.29,0.1,1584.26
+ORD01121,2025-02-23,East,Store,Fashion,T-Shirt,1,464.89,0.0,464.89
+ORD01122,2025-07-29,West,Store,Electronics,Power Bank,2,749.02,0.05,1423.14
+ORD01123,2025-01-12,East,Store,Electronics,Mouse,3,547.29,0.1,1477.68
+ORD01124,2025-08-29,North,Online,Home,Water Bottle,4,321.67,0.05,1222.35
+ORD01125,2025-03-26,West,Online,Electronics,Power Bank,4,739.3,0.05,2809.34
+ORD01126,2025-04-24,East,Online,Fashion,Jeans,2,1120.47,0.15,1904.8
+ORD01127,2025-12-20,South,Online,Home,Water Bottle,1,271.3,0.05,257.74
+ORD01128,2025-06-06,West,Store,Beauty,Sunscreen,2,381.19,0.05,724.26
+ORD01129,2025-03-14,North,Online,Home,Desk Lamp,3,781.27,0.15,1992.24
+ORD01130,2025-07-19,West,Online,Beauty,Shampoo,1,238.3,0.15,202.56
+ORD01131,2025-04-27,West,Online,Home,Water Bottle,2,297.61,0.0,595.22
+ORD01132,2025-07-30,South,Online,Beauty,Face Wash,3,198.56,0.05,565.9
+ORD01133,2025-09-18,East,Online,Electronics,Keyboard,3,1293.56,0.1,3492.61
+ORD01134,2025-03-03,East,Online,Electronics,Power Bank,4,844.31,0.15,2870.65
+ORD01135,2025-08-29,West,Store,Beauty,Sunscreen,3,424.76,0.05,1210.57
+ORD01136,2025-05-08,East,Online,Home,Water Bottle,2,290.41,0.05,551.78
+ORD01137,2025-06-24,West,Online,Electronics,Headphones,4,907.88,0.0,3631.52
+ORD01138,2025-03-20,East,Online,Electronics,Headphones,1,941.85,0.15,800.57
+ORD01139,2025-05-10,West,Online,Home,Storage Box,4,367.8,0.05,1397.64
+ORD01140,2025-01-05,South,Online,Home,Desk Lamp,4,872.41,0.1,3140.68
+ORD01141,2025-08-16,East,Online,Fashion,Jeans,3,1101.92,0.1,2975.18
+ORD01142,2025-06-18,West,Online,Beauty,Shampoo,3,228.91,0.0,686.73
+ORD01143,2025-07-17,South,Store,Home,Water Bottle,3,280.27,0.2,672.65
+ORD01144,2025-08-25,West,Online,Beauty,Face Wash,3,207.58,0.0,622.74
+ORD01145,2025-05-22,South,Store,Electronics,Keyboard,2,1227.23,0.15,2086.29
+ORD01146,2025-01-18,North,Online,Electronics,Power Bank,3,823.59,0.1,2223.69
+ORD01147,2025-02-07,East,Online,Home,Storage Box,1,336.03,0.05,319.23
+ORD01148,2025-10-22,North,Online,Fashion,Backpack,3,829.51,0.1,2239.68
+ORD01149,2025-09-06,West,Store,Electronics,Mouse,4,544.19,0.0,2176.76
+ORD01150,2025-03-06,North,Online,Fashion,T-Shirt,2,530.33,0.05,1007.63
+ORD01151,2025-05-14,North,Store,Home,Water Bottle,2,285.52,0.05,542.49
+ORD01152,2025-10-08,West,Online,Fashion,Sneakers,1,1724.73,0.1,1552.26
+ORD01153,2025-04-08,West,Store,Electronics,Headphones,1,979.38,0.2,783.5
+ORD01154,2025-05-02,West,Online,Fashion,Sneakers,4,1799.82,0.1,6479.35
+ORD01155,2025-08-20,East,Store,Fashion,Backpack,1,888.89,0.05,844.45
+ORD01156,2025-08-02,West,Store,Fashion,Backpack,1,917.55,0.05,871.67
+ORD01157,2025-11-29,West,Online,Fashion,Sneakers,3,1932.27,0.1,5217.13
+ORD01158,2025-06-18,West,Store,Home,Desk Lamp,1,745.77,0.0,745.77
+ORD01159,2025-10-07,North,Online,Fashion,Backpack,2,840.09,0.0,1680.18
+ORD01160,2025-12-17,West,Online,Home,Water Bottle,3,299.45,0.15,763.6
+ORD01161,2025-06-24,West,Online,Beauty,Shampoo,2,256.39,0.2,410.22
+ORD01162,2025-02-11,South,Online,Electronics,Mouse,2,449.82,0.15,764.69
+ORD01163,2025-07-19,East,Store,Electronics,Mouse,3,540.87,0.0,1622.61
+ORD01164,2025-04-18,West,Store,Beauty,Moisturizer,1,322.5,0.05,306.38
+ORD01165,2025-02-11,East,Online,Electronics,Mouse,3,539.54,0.2,1294.9
+ORD01166,2025-01-04,West,Online,Home,Storage Box,1,382.59,0.15,325.2
+ORD01167,2025-11-25,North,Online,Home,Water Bottle,2,319.75,0.0,639.5
+ORD01168,2025-12-31,North,Store,Electronics,Power Bank,3,817.85,0.05,2330.87
+ORD01169,2025-08-31,South,Online,Beauty,Face Wash,4,203.62,0.15,692.31
+ORD01170,2025-12-31,South,Store,Fashion,Jeans,1,1315.19,0.05,1249.43
+ORD01171,2025-10-13,South,Store,Beauty,Shampoo,4,227.35,0.0,909.4
+ORD01172,2025-06-01,West,Store,Fashion,Sneakers,2,1764.19,0.15,2999.12
+ORD01173,2025-06-16,West,Online,Fashion,Sneakers,4,1734.19,0.1,6243.08
+ORD01174,2025-12-12,East,Online,Electronics,Headphones,1,971.26,0.0,971.26
+ORD01175,2025-09-16,North,Store,Fashion,Sneakers,4,1826.7,0.0,7306.8
+ORD01176,2025-05-17,West,Store,Fashion,T-Shirt,2,452.19,0.15,768.72
+ORD01177,2025-12-24,South,Store,Fashion,T-Shirt,2,455.46,0.05,865.37
+ORD01178,2025-07-12,South,Store,Electronics,Keyboard,2,1179.65,0.0,2359.3
+ORD01179,2025-03-02,South,Store,Fashion,T-Shirt,1,504.09,0.05,478.89
+ORD01180,2025-06-14,South,Online,Electronics,Power Bank,3,842.4,0.05,2400.84
+ORD01181,2025-05-08,North,Online,Beauty,Moisturizer,1,379.39,0.05,360.42
+ORD01182,2025-11-29,South,Online,Beauty,Moisturizer,1,382.01,0.2,305.61
+ORD01183,2025-05-03,North,Online,Beauty,Sunscreen,1,425.69,0.05,404.41
+ORD01184,2025-06-04,West,Store,Electronics,Mouse,1,489.85,0.0,489.85
+ORD01185,2025-12-17,North,Online,Home,Storage Box,4,321.87,0.1,1158.73
+ORD01186,2025-06-06,North,Online,Fashion,T-Shirt,1,499.95,0.0,499.95
+ORD01187,2025-04-06,West,Online,Fashion,T-Shirt,2,526.88,0.05,1001.07
+ORD01188,2025-10-31,West,Store,Home,Water Bottle,1,315.09,0.05,299.34
+ORD01189,2025-11-26,West,Store,Electronics,Mouse,2,534.59,0.05,1015.72
+ORD01190,2025-08-28,West,Store,Electronics,Headphones,4,887.88,0.0,3551.52
+ORD01191,2025-01-14,North,Online,Home,Storage Box,3,344.84,0.0,1034.52
+ORD01192,2025-11-29,North,Store,Beauty,Moisturizer,3,369.02,0.1,996.35
+ORD01193,2025-03-13,East,Online,Electronics,Mouse,4,534.61,0.0,2138.44
+ORD01194,2025-02-13,South,Online,Beauty,Sunscreen,3,361.33,0.0,1083.99
+ORD01195,2025-04-18,South,Online,Beauty,Shampoo,2,238.1,0.1,428.58
+ORD01196,2025-09-10,West,Store,Beauty,Face Wash,4,181.18,0.0,724.72
+ORD01197,2025-08-31,South,Store,Fashion,Sneakers,2,1691.23,0.15,2875.09
+ORD01198,2025-07-04,East,Store,Electronics,Headphones,2,849.19,0.05,1613.46
+ORD01199,2025-01-08,West,Online,Beauty,Shampoo,3,236.0,0.1,637.2
+ORD01200,2025-09-26,North,Online,Fashion,Backpack,1,852.83,0.15,724.91
